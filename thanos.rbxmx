@@ -1,0 +1,5682 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+<Meta name="ExplicitAutoJoints">true</Meta>
+<External>null</External>
+<External>nil</External>
+<Item class="Model" referent="RBX1">
+<Properties>
+<token name="ModelStreamingMode">2</token>
+<string name="Name">StandMorph</string>
+<Ref name="PrimaryPart">RBX2</Ref>
+</Properties>
+<Item class="AnimationController" referent="RBX3">
+<Properties>
+</Properties>
+<Item class="Animator" referent="RBX4">
+<Properties>
+</Properties>
+</Item>
+</Item>
+<Item class="Folder" referent="RBX5">
+<Properties>
+<string name="Name">RightUpperLeg_Extra_Parts</string>
+</Properties>
+<Item class="MeshPart" referent="RBX6">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-125.113845825195</X>
+<Y>726.008544921875</Y>
+<Z>790.645935058594</Z>
+<R00>-0.953844368458</R00>
+<R01>0.271878719330</R01>
+<R02>0.127526432276</R02>
+<R10>0.294560432434</R10>
+<R11>0.929695963860</R11>
+<R12>0.221132710576</R12>
+<R20>-0.058439537883</R20>
+<R21>0.248490452766</R21>
+<R22>-0.966869890690</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>1.299768805504</X>
+<Y>1.206558108330</Y>
+<Z>1.420551896095</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>rbxassetid://110796665912554</url></Content>
+<string name="Name">Meshes/thanos_LeftLeg.010 (1)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.299768805504</X>
+<Y>1.206558108330</Y>
+<Z>1.420551896095</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://71561552218046</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000000726959</X>
+<Y>0.001364683034</Y>
+<Z>-0.005095619708</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Folder" referent="RBX7">
+<Properties>
+<string name="Name">RightUpperArm_Extra_Parts</string>
+</Properties>
+<Item class="MeshPart" referent="RBX8">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-125.808090209961</X>
+<Y>728.191955566406</Y>
+<Z>791.618896484375</Z>
+<R00>-0.865883708000</R00>
+<R01>0.257192850113</R01>
+<R02>-0.429065495729</R02>
+<R10>0.443286359310</R10>
+<R11>-0.002990856767</R11>
+<R12>-0.896375179291</R12>
+<R20>-0.231824547052</R20>
+<R21>-0.966355502605</R21>
+<R22>-0.111420407891</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>1.018997192383</X>
+<Y>1.267929792404</Y>
+<Z>1.182159423828</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1312</token>
+<Content name="MeshId"><url>rbxassetid://136775791019067</url></Content>
+<string name="Name">Meshes/thanos_ichigiogay.001 (2)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.018997192383</X>
+<Y>1.267929792404</Y>
+<Z>1.182159423828</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://118311205267104</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000004931342</X>
+<Y>-0.002674367744</Y>
+<Z>0.003965363838</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Folder" referent="RBX9">
+<Properties>
+<string name="Name">RightLowerLeg_Extra_Parts</string>
+</Properties>
+<Item class="MeshPart" referent="RBX10">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-125.348266601562</X>
+<Y>725.139587402344</Y>
+<Z>790.309753417969</Z>
+<R00>-0.953844368458</R00>
+<R01>0.252083271742</R01>
+<R02>0.163202464581</R02>
+<R10>0.294560432434</R10>
+<R11>0.891140937805</R11>
+<R12>0.345111638308</R12>
+<R20>-0.058439537883</R20>
+<R21>0.377255797386</R21>
+<R22>-0.924263477325</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>1.254618644714</X>
+<Y>0.954686164856</Y>
+<Z>1.309905052185</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>rbxassetid://88062448168208</url></Content>
+<string name="Name">Meshes/thanos_LeftLeg.029 (1)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.254618644714</X>
+<Y>0.954686164856</Y>
+<Z>1.309905052185</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://134169862552940</url></Content>
+<Vector3 name="Velocity">
+<X>0.000000945730</X>
+<Y>0.002759361640</Y>
+<Z>-0.008701731451</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="MeshPart" referent="RBX11">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-125.273078918457</X>
+<Y>725.433349609375</Y>
+<Z>790.563232421875</Z>
+<R00>-0.953844368458</R00>
+<R01>0.252083271742</R01>
+<R02>0.163202464581</R02>
+<R10>0.294560432434</R10>
+<R11>0.891140937805</R11>
+<R12>0.345111638308</R12>
+<R20>-0.058439537883</R20>
+<R21>0.377255797386</R21>
+<R22>-0.924263477325</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>1.289113283157</X>
+<Y>0.909153044224</Y>
+<Z>1.584369659424</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1088</token>
+<Content name="MeshId"><url>rbxassetid://129822005710234</url></Content>
+<string name="Name">Meshes/thanos_LeftLeg.003 (1)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.289113283157</X>
+<Y>0.909153044224</Y>
+<Z>1.584369659424</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://74585275593924</url></Content>
+<Vector3 name="Velocity">
+<X>0.000000378672</X>
+<Y>0.001707587042</Y>
+<Z>-0.007482639048</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Folder" referent="RBX12">
+<Properties>
+<string name="Name">RightLowerArm_Extra_Parts</string>
+</Properties>
+<Item class="MeshPart" referent="RBX13">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-125.804946899414</X>
+<Y>728.401428222656</Y>
+<Z>792.048339843750</Z>
+<R00>-0.315308272839</R00>
+<R01>-0.353879600763</R01>
+<R02>0.880539655685</R02>
+<R10>-0.173270836473</R10>
+<R11>-0.890805602074</R11>
+<R12>-0.420051038265</R12>
+<R20>0.933036983013</R20>
+<R21>-0.285017430782</R21>
+<R22>0.219561323524</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>1.082992553711</X>
+<Y>1.012419939041</Y>
+<Z>1.136640548706</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1312</token>
+<Content name="MeshId"><url>rbxassetid://134947748329420</url></Content>
+<string name="Name">Meshes/thanos_ichigiogay.003 (2)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.082992553711</X>
+<Y>1.012419939041</Y>
+<Z>1.136640548706</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://118311205267104</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000005338511</X>
+<Y>-0.004456519615</Y>
+<Z>0.004834659863</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Folder" referent="RBX14">
+<Properties>
+<string name="Name">RightHand_Extra_Parts</string>
+</Properties>
+<Item class="MeshPart" referent="RBX15">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-125.557800292969</X>
+<Y>728.983215332031</Y>
+<Z>792.182922363281</Z>
+<R00>-0.135978013277</R00>
+<R01>-0.454048544168</R01>
+<R02>0.880539655685</R02>
+<R10>0.219884648919</R10>
+<R11>-0.880459070206</R11>
+<R12>-0.420051038265</R12>
+<R20>0.966002523899</R20>
+<R21>0.136499345303</R21>
+<R22>0.219561323524</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>0.992620229721</X>
+<Y>0.354691028595</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1312</token>
+<Content name="MeshId"><url>rbxassetid://115660067610623</url></Content>
+<string name="Name">Meshes/thanos_ichigiogay.010 (2)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>0.992620229721</X>
+<Y>0.354691028595</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://118311205267104</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000006457389</X>
+<Y>-0.005014552269</Y>
+<Z>0.007249034941</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Folder" referent="RBX16">
+<Properties>
+<string name="Name">RightFoot_Extra_Parts</string>
+</Properties>
+<Item class="MeshPart" referent="RBX17">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-125.475975036621</X>
+<Y>724.694213867188</Y>
+<Z>790.153320312500</Z>
+<R00>-0.953844368458</R00>
+<R01>0.167849630117</R01>
+<R02>0.249013081193</R02>
+<R10>0.294560432434</R10>
+<R11>0.684312999249</R11>
+<R12>0.667045652866</R12>
+<R20>-0.058439537883</R20>
+<R21>0.709607124329</R21>
+<R22>-0.702169895172</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>1.083956360817</X>
+<Y>0.330232977867</Y>
+<Z>1.235480070114</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>rbxassetid://104691078514662</url></Content>
+<string name="Name">Meshes/thanos_LeftLeg.001 (1)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.083956360817</X>
+<Y>0.330232977867</Y>
+<Z>1.235480070114</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://125794712595057</url></Content>
+<Vector3 name="Velocity">
+<X>0.000001802867</X>
+<Y>0.003408302087</Y>
+<Z>-0.010549998842</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Folder" referent="RBX18">
+<Properties>
+<string name="Name">LowerTorso_Extra_Parts</string>
+</Properties>
+<Item class="MeshPart" referent="RBX19">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-124.526161193848</X>
+<Y>726.732910156250</Y>
+<Z>790.513916015625</Z>
+<R00>-0.957340419292</R00>
+<R01>-0.066219806671</R01>
+<R02>-0.281272530556</R02>
+<R10>-0.000285461487</R10>
+<R11>0.973604083061</R11>
+<R12>-0.228243395686</R12>
+<R20>0.288962304592</R20>
+<R21>-0.218426316977</R21>
+<R22>-0.932089447975</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>2.062903881073</X>
+<Y>0.285854369402</Y>
+<Z>1.298495054245</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1312</token>
+<Content name="MeshId"><url>rbxassetid://84737628853859</url></Content>
+<string name="Name">Meshes/thanos_Cube.005 (1)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>2.062903881073</X>
+<Y>0.285854369402</Y>
+<Z>1.298495054245</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://132120662299376</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000002116647</X>
+<Y>0.001913680928</Y>
+<Z>-0.002089551417</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="MeshPart" referent="RBX20">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-124.520912170410</X>
+<Y>726.590026855469</Y>
+<Z>790.531127929688</Z>
+<R00>-0.957340419292</R00>
+<R01>-0.066219806671</R01>
+<R02>-0.281272530556</R02>
+<R10>-0.000285461487</R10>
+<R11>0.973604083061</R11>
+<R12>-0.228243395686</R12>
+<R20>0.288962304592</R20>
+<R21>-0.218426316977</R21>
+<R22>-0.932089447975</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>2.032055616379</X>
+<Y>0.433614820242</Y>
+<Z>1.074223041534</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>rbxassetid://129426459214319</url></Content>
+<string name="Name">Meshes/thanos_Torso.049 (2)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>2.032055616379</X>
+<Y>0.433614820242</Y>
+<Z>1.074223041534</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://121864975268285</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000001842427</X>
+<Y>0.001842262805</Y>
+<Z>-0.002682506340</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="MeshPart" referent="RBX21">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-124.522048950195</X>
+<Y>726.764892578125</Y>
+<Z>790.527526855469</Z>
+<R00>-0.957340419292</R00>
+<R01>-0.066219806671</R01>
+<R02>-0.281272530556</R02>
+<R10>-0.000285461487</R10>
+<R11>0.973604083061</R11>
+<R12>-0.228243395686</R12>
+<R20>0.288962304592</R20>
+<R21>-0.218426316977</R21>
+<R22>-0.932089447975</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>2.391380310059</X>
+<Y>0.752498030663</Y>
+<Z>1.563480138779</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1088</token>
+<Content name="MeshId"><url>rbxassetid://132127118710113</url></Content>
+<string name="Name">Meshes/thanos_Cube.138 (1)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>2.391380310059</X>
+<Y>0.752498030663</Y>
+<Z>1.563480138779</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://74585275593924</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000002178225</X>
+<Y>0.001857204828</Y>
+<Z>-0.001956826774</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Folder" referent="RBX22">
+<Properties>
+<string name="Name">LeftUpperLeg_Extra_Parts</string>
+</Properties>
+<Item class="MeshPart" referent="RBX23">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-123.876846313477</X>
+<Y>726.033142089844</Y>
+<Z>790.553710937500</Z>
+<R00>-0.912606596947</R00>
+<R01>-0.327162176371</R01>
+<R02>-0.245181649923</R02>
+<R10>-0.236700937152</R10>
+<R11>0.911778807640</R11>
+<R12>-0.335607081652</R12>
+<R20>0.333349347115</R20>
+<R21>-0.248242482543</R21>
+<R22>-0.909534931183</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>1.299768805504</X>
+<Y>1.206558108330</Y>
+<Z>1.420551896095</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>rbxassetid://80679509044319</url></Content>
+<string name="Name">Meshes/thanos_LeftLeg.009 (1)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.299768805504</X>
+<Y>1.206558108330</Y>
+<Z>1.420551896095</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://121888971841332</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000000773155</X>
+<Y>0.001749782008</Y>
+<Z>-0.004993529525</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Folder" referent="RBX24">
+<Properties>
+<string name="Name">LeftUpperArm_Extra_Parts</string>
+</Properties>
+<Item class="MeshPart" referent="RBX25">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-123.345008850098</X>
+<Y>727.961791992188</Y>
+<Z>789.845275878906</Z>
+<R00>-0.500987052917</R00>
+<R01>0.248704403639</R01>
+<R02>-0.828949987888</R02>
+<R10>-0.307341516018</R10>
+<R11>0.844263494015</R11>
+<R12>0.439044833183</R12>
+<R20>0.809044539928</R20>
+<R21>0.474726587534</R21>
+<R22>-0.346527963877</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Color3 name="Color">
+<R>1.000000000000</R>
+<G>0.360784322023</G>
+<B>0.164705887437</B>
+</Color3>
+<Vector3 name="InitialSize">
+<X>1.018997192383</X>
+<Y>1.267929792404</Y>
+<Z>1.182159423828</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1312</token>
+<Content name="MeshId"><url>rbxassetid://82805654776335</url></Content>
+<string name="Name">Meshes/thanos_ichigiogay.002 (2)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.018997192383</X>
+<Y>1.267929792404</Y>
+<Z>1.182159423828</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://118311205267104</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000004469207</X>
+<Y>0.004690756090</Y>
+<Z>0.003010230139</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Folder" referent="RBX26">
+<Properties>
+<string name="Name">LeftLowerLeg_Extra_Parts</string>
+</Properties>
+<Item class="MeshPart" referent="RBX27">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-123.689628601074</X>
+<Y>725.128784179688</Y>
+<Z>790.462158203125</Z>
+<R00>-0.912606596947</R00>
+<R01>-0.128676488996</R01>
+<R02>-0.388061195612</R02>
+<R10>-0.236700937152</R10>
+<R11>0.940214216709</R11>
+<R12>0.244887620211</R12>
+<R20>0.333349347115</R20>
+<R21>0.315340518951</R21>
+<R22>-0.888503432274</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>1.254618644714</X>
+<Y>0.954686164856</Y>
+<Z>1.309905052185</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>rbxassetid://70717259563557</url></Content>
+<string name="Name">Meshes/thanos_LeftLeg.006 (1)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.254618644714</X>
+<Y>0.954686164856</Y>
+<Z>1.309905052185</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://107235794639374</url></Content>
+<Vector3 name="Velocity">
+<X>0.000000964752</X>
+<Y>0.002130078617</Y>
+<Z>-0.008746544831</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="MeshPart" referent="RBX28">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-123.691238403320</X>
+<Y>725.453063964844</Y>
+<Z>790.688049316406</Z>
+<R00>-0.912606596947</R00>
+<R01>-0.128676488996</R01>
+<R02>-0.388061195612</R02>
+<R10>-0.236700937152</R10>
+<R11>0.940214216709</R11>
+<R12>0.244887620211</R12>
+<R20>0.333349347115</R20>
+<R21>0.315340518951</R21>
+<R22>-0.888503432274</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>1.289113283157</X>
+<Y>0.909153044224</Y>
+<Z>1.584369659424</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1088</token>
+<Content name="MeshId"><url>rbxassetid://108399757788831</url></Content>
+<string name="Name">Meshes/thanos_LeftLeg.007 (1)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.289113283157</X>
+<Y>0.909153044224</Y>
+<Z>1.584369659424</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://74585275593924</url></Content>
+<Vector3 name="Velocity">
+<X>0.000000339395</X>
+<Y>0.001192644238</Y>
+<Z>-0.007400808390</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Folder" referent="RBX29">
+<Properties>
+<string name="Name">LeftLowerArm_Extra_Parts</string>
+</Properties>
+<Item class="MeshPart" referent="RBX30">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-123.272224426270</X>
+<Y>727.243347167969</Y>
+<Z>789.612915039062</Z>
+<R00>-0.500987052917</R00>
+<R01>-0.307153820992</R01>
+<R02>-0.809115886688</R02>
+<R10>-0.307341516018</R10>
+<R11>0.937107264996</R11>
+<R12>-0.165442258120</R12>
+<R20>0.809044539928</R20>
+<R21>0.165790498257</R21>
+<R22>-0.563879847527</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>1.319140195847</X>
+<Y>1.062622904778</Y>
+<Z>1.331189274788</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1088</token>
+<Content name="MeshId"><url>rbxassetid://137371570319536</url></Content>
+<string name="Name">Meshes/thanos_ichigiogay.016</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.319140195847</X>
+<Y>1.062622904778</Y>
+<Z>1.331189274788</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://74585275593924</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000003086762</X>
+<Y>0.005655176006</Y>
+<Z>0.000028738636</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="MeshPart" referent="RBX31">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-123.031303405762</X>
+<Y>727.547119140625</Y>
+<Z>789.185424804688</Z>
+<R00>0.500987052917</R00>
+<R01>0.307153820992</R01>
+<R02>-0.809115886688</R02>
+<R10>0.307341516018</R10>
+<R11>-0.937107264996</R11>
+<R12>-0.165442258120</R12>
+<R20>-0.809044539928</R20>
+<R21>-0.165790498257</R21>
+<R22>-0.563879847527</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Color3 name="Color">
+<R>0.972549021244</R>
+<G>0.752941191196</G>
+<B>0.403921574354</B>
+</Color3>
+<Vector3 name="InitialSize">
+<X>0.125272274017</X>
+<Y>0.159080862999</Y>
+<Z>0.134859293699</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1088</token>
+<Content name="MeshId"><url>rbxassetid://79339394753680</url></Content>
+<string name="Name">Meshes/thanos_ichigiogay.014 (1)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>0.125272274017</X>
+<Y>0.159080862999</Y>
+<Z>0.134859293699</Z>
+</Vector3>
+<Vector3 name="Velocity">
+<X>-0.000003665330</X>
+<Y>0.007429691032</Y>
+<Z>0.001289372332</Z>
+</Vector3>
+</Properties>
+<Item class="Attachment" referent="RBX32">
+<Properties>
+</Properties>
+<Item class="ParticleEmitter" referent="RBX33">
+<Properties>
+<float name="Brightness">10.000000000000</float>
+<ColorSequence name="Color">0 0.972549 0.752941 0.403922 0 1 0.972549 0.752941 0.403922 0 </ColorSequence>
+<float name="Drag">1.000000000000</float>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.45 0.75 </NumberRange>
+<bool name="LockedToPart">true</bool>
+<string name="Name">Shine</string>
+<float name="Rate">40.000000000000</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 0.2 0 1 0.2 0 </NumberSequence>
+<NumberRange name="Speed">0 0 </NumberRange>
+<Content name="Texture"><url>rbxassetid://13008240253</url></Content>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX34">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-122.843376159668</X>
+<Y>727.183410644531</Y>
+<Z>789.195556640625</Z>
+<R00>-0.500987052917</R00>
+<R01>-0.307153820992</R01>
+<R02>-0.809115886688</R02>
+<R10>-0.307341516018</R10>
+<R11>0.937107264996</R11>
+<R12>-0.165442258120</R12>
+<R20>0.809044539928</R20>
+<R21>0.165790498257</R21>
+<R22>-0.563879847527</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Color3 name="Color">
+<R>0.529411792755</R>
+<G>0.898039221764</G>
+<B>1.000000000000</B>
+</Color3>
+<Vector3 name="InitialSize">
+<X>0.085420608521</X>
+<Y>0.137339696288</Y>
+<Z>0.090959504247</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1088</token>
+<Content name="MeshId"><url>rbxassetid://133588363803706</url></Content>
+<string name="Name">Meshes/thanos_ichigiogay.013 (1)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>0.085420608521</X>
+<Y>0.137339696288</Y>
+<Z>0.090959504247</Z>
+</Vector3>
+<Vector3 name="Velocity">
+<X>-0.000002966922</X>
+<Y>0.007388005964</Y>
+<Z>-0.000219988637</Z>
+</Vector3>
+</Properties>
+<Item class="Attachment" referent="RBX35">
+<Properties>
+</Properties>
+<Item class="ParticleEmitter" referent="RBX36">
+<Properties>
+<float name="Brightness">10.000000000000</float>
+<ColorSequence name="Color">0 0.223529 0.533333 1 0 1 0.223529 0.533333 1 0 </ColorSequence>
+<float name="Drag">1.000000000000</float>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.45 0.75 </NumberRange>
+<bool name="LockedToPart">true</bool>
+<string name="Name">Shine</string>
+<float name="Rate">40.000000000000</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 0.2 0 1 0.2 0 </NumberSequence>
+<NumberRange name="Speed">0 0 </NumberRange>
+<Content name="Texture"><url>rbxassetid://13008240253</url></Content>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX37">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-122.736106872559</X>
+<Y>727.115478515625</Y>
+<Z>789.925292968750</Z>
+<R00>-0.500987052917</R00>
+<R01>-0.307153820992</R01>
+<R02>-0.809115886688</R02>
+<R10>-0.307341516018</R10>
+<R11>0.937107264996</R11>
+<R12>-0.165442258120</R12>
+<R20>0.809044539928</R20>
+<R21>0.165790498257</R21>
+<R22>-0.563879847527</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Color3 name="Color">
+<R>0.137254908681</R>
+<G>1.000000000000</G>
+<B>0.164705887437</B>
+</Color3>
+<Vector3 name="InitialSize">
+<X>0.108066797256</X>
+<Y>0.141193419695</Y>
+<Z>0.088621139526</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1088</token>
+<Content name="MeshId"><url>rbxassetid://87823846389131</url></Content>
+<string name="Name">Meshes/thanos_ichigiogay.015 (1)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>0.108066797256</X>
+<Y>0.141193419695</Y>
+<Z>0.088621139526</Z>
+</Vector3>
+<Vector3 name="Velocity">
+<X>-0.000002844722</X>
+<Y>0.004359860439</Y>
+<Z>-0.000501900679</Z>
+</Vector3>
+</Properties>
+<Item class="Attachment" referent="RBX38">
+<Properties>
+</Properties>
+<Item class="ParticleEmitter" referent="RBX39">
+<Properties>
+<float name="Brightness">10.000000000000</float>
+<ColorSequence name="Color">0 0.137255 1 0.164706 0 1 0.137255 1 0.164706 0 </ColorSequence>
+<float name="Drag">1.000000000000</float>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.45 0.75 </NumberRange>
+<bool name="LockedToPart">true</bool>
+<string name="Name">Shine</string>
+<float name="Rate">40.000000000000</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 0.2 0 1 0.2 0 </NumberSequence>
+<NumberRange name="Speed">0 0 </NumberRange>
+<Content name="Texture"><url>rbxassetid://13008240253</url></Content>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX40">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-122.712806701660</X>
+<Y>727.226135253906</Y>
+<Z>789.317993164062</Z>
+<R00>-0.500987052917</R00>
+<R01>-0.307153820992</R01>
+<R02>-0.809115886688</R02>
+<R10>-0.307341516018</R10>
+<R11>0.937107264996</R11>
+<R12>-0.165442258120</R12>
+<R20>0.809044539928</R20>
+<R21>0.165790498257</R21>
+<R22>-0.563879847527</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Color3 name="Color">
+<R>1.000000000000</R>
+<G>0.352941185236</G>
+<B>0.890196084976</B>
+</Color3>
+<Vector3 name="InitialSize">
+<X>0.081907868385</X>
+<Y>0.123121537268</Y>
+<Z>0.095367833972</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1088</token>
+<Content name="MeshId"><url>rbxassetid://107369310968673</url></Content>
+<string name="Name">Meshes/thanos_ichigiogay.012 (1)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>0.081907868385</X>
+<Y>0.123121537268</Y>
+<Z>0.095367833972</Z>
+</Vector3>
+<Vector3 name="Velocity">
+<X>-0.000003050365</X>
+<Y>0.006880153902</Y>
+<Z>-0.000042683212</Z>
+</Vector3>
+</Properties>
+<Item class="Attachment" referent="RBX41">
+<Properties>
+</Properties>
+<Item class="ParticleEmitter" referent="RBX42">
+<Properties>
+<float name="Brightness">10.000000000000</float>
+<ColorSequence name="Color">0 1 0.352941 0.890196 0 1 1 0.352941 0.890196 0 </ColorSequence>
+<float name="Drag">1.000000000000</float>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.45 0.75 </NumberRange>
+<bool name="LockedToPart">true</bool>
+<string name="Name">Shine</string>
+<float name="Rate">40.000000000000</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 0.2 0 1 0.2 0 </NumberSequence>
+<NumberRange name="Speed">0 0 </NumberRange>
+<Content name="Texture"><url>rbxassetid://13008240253</url></Content>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX43">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-123.007652282715</X>
+<Y>727.149658203125</Y>
+<Z>789.081054687500</Z>
+<R00>-0.500987052917</R00>
+<R01>-0.307153820992</R01>
+<R02>-0.809115886688</R02>
+<R10>-0.307341516018</R10>
+<R11>0.937107264996</R11>
+<R12>-0.165442258120</R12>
+<R20>0.809044539928</R20>
+<R21>0.165790498257</R21>
+<R22>-0.563879847527</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Color3 name="Color">
+<R>1.000000000000</R>
+<G>0.360784322023</G>
+<B>0.164705887437</B>
+</Color3>
+<Vector3 name="InitialSize">
+<X>0.085420608521</X>
+<Y>0.137260943651</Y>
+<Z>0.090959504247</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1088</token>
+<Content name="MeshId"><url>rbxassetid://87799784298329</url></Content>
+<string name="Name">Meshes/thanos_ichigiogay.011 (1)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>0.085420608521</X>
+<Y>0.137260943651</Y>
+<Z>0.090959504247</Z>
+</Vector3>
+<Vector3 name="Velocity">
+<X>-0.000002900802</X>
+<Y>0.007862864994</Y>
+<Z>-0.000360060600</Z>
+</Vector3>
+</Properties>
+<Item class="Attachment" referent="RBX44">
+<Properties>
+</Properties>
+<Item class="ParticleEmitter" referent="RBX45">
+<Properties>
+<float name="Brightness">10.000000000000</float>
+<ColorSequence name="Color">0 1 0.360784 0.164706 0 1 1 0.360784 0.164706 0 </ColorSequence>
+<float name="Drag">1.000000000000</float>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.45 0.75 </NumberRange>
+<bool name="LockedToPart">true</bool>
+<string name="Name">Shine</string>
+<float name="Rate">40.000000000000</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 0.2 0 1 0.2 0 </NumberSequence>
+<NumberRange name="Speed">0 0 </NumberRange>
+<Content name="Texture"><url>rbxassetid://13008240253</url></Content>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX46">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-123.171173095703</X>
+<Y>727.132141113281</Y>
+<Z>788.998474121094</Z>
+<R00>-0.500987052917</R00>
+<R01>-0.307153820992</R01>
+<R02>-0.809115886688</R02>
+<R10>-0.307341516018</R10>
+<R11>0.937107264996</R11>
+<R12>-0.165442258120</R12>
+<R20>0.809044539928</R20>
+<R21>0.165790498257</R21>
+<R22>-0.563879847527</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Color3 name="Color">
+<R>1.000000000000</R>
+<G>0.662745118141</G>
+<B>0.435294121504</B>
+</Color3>
+<Vector3 name="InitialSize">
+<X>0.081907749176</X>
+<Y>0.122910507023</Y>
+<Z>0.095367833972</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1088</token>
+<Content name="MeshId"><url>rbxassetid://125483354583807</url></Content>
+<string name="Name">Meshes/thanos_ichigiogay.007 (1)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>0.081907749176</X>
+<Y>0.122910507023</Y>
+<Z>0.095367833972</Z>
+</Vector3>
+<Vector3 name="Velocity">
+<X>-0.000002866224</X>
+<Y>0.008205253631</Y>
+<Z>-0.000432757079</Z>
+</Vector3>
+</Properties>
+<Item class="Attachment" referent="RBX47">
+<Properties>
+</Properties>
+<Item class="ParticleEmitter" referent="RBX48">
+<Properties>
+<float name="Brightness">10.000000000000</float>
+<ColorSequence name="Color">0 0.972549 0.568627 0.364706 0 1 0.972549 0.568627 0.364706 0 </ColorSequence>
+<float name="Drag">1.000000000000</float>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.45 0.75 </NumberRange>
+<bool name="LockedToPart">true</bool>
+<string name="Name">Shine</string>
+<float name="Rate">40.000000000000</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 0.2 0 1 0.2 0 </NumberSequence>
+<NumberRange name="Speed">0 0 </NumberRange>
+<Content name="Texture"><url>rbxassetid://13008240253</url></Content>
+</Properties>
+</Item>
+</Item>
+</Item>
+</Item>
+<Item class="Folder" referent="RBX49">
+<Properties>
+<string name="Name">LeftHand_Extra_Parts</string>
+</Properties>
+<Item class="MeshPart" referent="RBX50">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-123.154777526855</X>
+<Y>726.821044921875</Y>
+<Z>789.555480957031</Z>
+<R00>-0.568682014942</R00>
+<R01>-0.148095443845</R01>
+<R02>-0.809115886688</R02>
+<R10>-0.021379858255</R10>
+<R11>0.985987722874</R11>
+<R12>-0.165442258120</R12>
+<R20>0.822279512882</R20>
+<R21>-0.076785221696</R21>
+<R22>-0.563879847527</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>1.021101951599</X>
+<Y>0.366253346205</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1088</token>
+<Content name="MeshId"><url>rbxassetid://78263031260183</url></Content>
+<string name="Name">Meshes/thanos_ichigiogay.008 (3)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.021101951599</X>
+<Y>0.366253346205</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://74585275593924</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000002275057</X>
+<Y>0.005893748719</Y>
+<Z>-0.001723783091</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Folder" referent="RBX51">
+<Properties>
+<string name="Name">LeftFoot_Extra_Parts</string>
+</Properties>
+<Item class="MeshPart" referent="RBX52">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-123.613311767578</X>
+<Y>724.662780761719</Y>
+<Z>790.340576171875</Z>
+<R00>-0.912606596947</R00>
+<R01>0.011957637966</R01>
+<R02>-0.408663868904</R02>
+<R10>-0.236700937152</R10>
+<R11>0.799554288387</R11>
+<R12>0.551983356476</R12>
+<R20>0.333349347115</R20>
+<R21>0.600474715233</R21>
+<R22>-0.726848065853</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>1.083956360817</X>
+<Y>0.330232977867</Y>
+<Z>1.235480070114</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>rbxassetid://82684347473900</url></Content>
+<string name="Name">Meshes/thanos_LeftLeg.005 (1)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.083956360817</X>
+<Y>0.330232977867</Y>
+<Z>1.235480070114</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://133864126561210</url></Content>
+<Vector3 name="Velocity">
+<X>0.000001861114</X>
+<Y>0.002634781413</Y>
+<Z>-0.010680424049</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Folder" referent="RBX53">
+<Properties>
+<string name="Name">HumanoidRootPart_Extra_Parts</string>
+</Properties>
+</Item>
+<Item class="Folder" referent="RBX54">
+<Properties>
+<string name="Name">Head_Extra_Parts</string>
+</Properties>
+<Item class="MeshPart" referent="RBX55">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-124.661560058594</X>
+<Y>728.846557617188</Y>
+<Z>791.467346191406</Z>
+<R00>-0.943604469299</R00>
+<R01>-0.030742155388</R01>
+<R02>0.329644620419</R02>
+<R10>0.037915721536</R10>
+<R11>0.979094207287</R11>
+<R12>0.199842214584</R12>
+<R20>-0.328896760941</R20>
+<R21>0.201070740819</R21>
+<R22>-0.922712087631</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>0.621464610100</X>
+<Y>0.138194561005</Y>
+<Z>0.101143658161</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1312</token>
+<Content name="MeshId"><url>rbxassetid://103085858538144</url></Content>
+<string name="Name">Meshes/thanos_Icosphere.001</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>0.605509340763</X>
+<Y>0.134646609426</Y>
+<Z>0.098546937108</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://130867630537105</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000006186824</X>
+<Y>-0.002043243498</Y>
+<Z>0.006681926548</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="MeshPart" referent="RBX56">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-124.498474121094</X>
+<Y>728.824584960938</Y>
+<Z>790.996948242188</Z>
+<R00>-0.943604469299</R00>
+<R01>-0.030742155388</R01>
+<R02>0.329644620419</R02>
+<R10>0.037915721536</R10>
+<R11>0.979094207287</R11>
+<R12>0.199842214584</R12>
+<R20>-0.328896760941</R20>
+<R21>0.201070740819</R21>
+<R22>-0.922712087631</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>1.236635208130</X>
+<Y>1.400547385216</Y>
+<Z>1.359352469444</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1312</token>
+<Content name="MeshId"><url>rbxassetid://119085068076117</url></Content>
+<string name="Name">Meshes/thanos_thanoshead.001 (3)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.204886317253</X>
+<Y>1.364590287209</Y>
+<Z>1.324452996254</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://101884265517874</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000006139296</X>
+<Y>-0.000090813701</Y>
+<Z>0.006590743549</Z>
+</Vector3>
+</Properties>
+<Item class="ParticleEmitter" referent="RBX57">
+<Properties>
+<ColorSequence name="Color">0 0 0 0 0 1 0.164706 0.133333 0.247059 0 </ColorSequence>
+<NumberRange name="Lifetime">0.48 0.48 </NumberRange>
+<float name="LightInfluence">1.000000000000</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">fire4</string>
+<float name="Rate">70.000000000000</float>
+<NumberRange name="RotSpeed">-100 100 </NumberRange>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 0.6 0.6 1 0 0 </NumberSequence>
+<NumberRange name="Speed">1 1 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>-360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://5407035714</url></Content>
+<NumberSequence name="Transparency">0 1 0 0.298052 0 0 0.698561 0 0 1 1 0 </NumberSequence>
+<float name="ZOffset">-1.000000000000</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX58">
+<Properties>
+<ColorSequence name="Color">0 0 0 0 0 1 0 0 0 0 </ColorSequence>
+<NumberRange name="Lifetime">0.48 0.48 </NumberRange>
+<float name="LightInfluence">1.000000000000</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">fire3</string>
+<float name="Rate">70.000000000000</float>
+<NumberRange name="RotSpeed">-100 100 </NumberRange>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 0.6 0.6 1 0 0 </NumberSequence>
+<NumberRange name="Speed">1 1 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>-360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://5407030718</url></Content>
+<NumberSequence name="Transparency">0 1 0 0.300593 0 0 0.700254 0 0 1 1 0 </NumberSequence>
+<float name="ZOffset">-1.000000000000</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX59">
+<Properties>
+<ColorSequence name="Color">0 0.133333 0.0941176 0.223529 0 0.324459 0.131337 0.0927082 0.220182 0 1 0 0 0 0 </ColorSequence>
+<NumberRange name="Lifetime">0.48 0.48 </NumberRange>
+<bool name="LockedToPart">true</bool>
+<string name="Name">fire2</string>
+<float name="Rate">70.000000000000</float>
+<NumberRange name="RotSpeed">-100 100 </NumberRange>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 0.6 0.6 1 0 0 </NumberSequence>
+<NumberRange name="Speed">1 1 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>-360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://5407029762</url></Content>
+<NumberSequence name="Transparency">0 1 0 0.302286 0 0 0.699407 0 0 1 1 0 </NumberSequence>
+<float name="ZOffset">-1.000000000000</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX60">
+<Properties>
+<ColorSequence name="Color">0 0.160784 0.121569 0.219608 0 0.319468 0.155434 0.117523 0.2123 0 1 0 0 0 0 </ColorSequence>
+<NumberRange name="Lifetime">0.48 0.48 </NumberRange>
+<bool name="LockedToPart">true</bool>
+<string name="Name">fire</string>
+<float name="Rate">70.000000000000</float>
+<NumberRange name="RotSpeed">-100 100 </NumberRange>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 0.6 0.6 1 0 0 </NumberSequence>
+<NumberRange name="Speed">1 1 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>-360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://5406968633</url></Content>
+<NumberSequence name="Transparency">0 1 0 0.301439 0 0 0.701101 0 0 1 1 0 </NumberSequence>
+<float name="ZOffset">-1.000000000000</float>
+</Properties>
+</Item>
+<Item class="Beam" referent="RBX61">
+<Properties>
+<Ref name="Attachment0">RBX62</Ref>
+<bool name="FaceCamera">true</bool>
+<float name="LightEmission">0.200000002980</float>
+<int name="Segments">40</int>
+<Content name="Texture"><url>http://www.roblox.com/asset/?id=5909151509</url></Content>
+<float name="TextureLength">0.800000011921</float>
+<float name="TextureSpeed">-1.000000000000</float>
+<NumberSequence name="Transparency">0 1 0 0.201083 0 0 0.800464 0 0 1 1 0 </NumberSequence>
+<float name="Width0">2.599999904633</float>
+<float name="Width1">2.599999904633</float>
+<float name="ZOffset">0.100000001490</float>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX62">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000000000</X>
+<Y>-0.429999351501</Y>
+<Z>-0.039993286133</Z>
+<R00>0.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-1.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX63">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-125.788711547852</X>
+<Y>728.194213867188</Y>
+<Z>791.637695312500</Z>
+<R00>-0.865883708000</R00>
+<R01>0.257192850113</R01>
+<R02>-0.429065495729</R02>
+<R10>0.443286359310</R10>
+<R11>-0.002990856767</R11>
+<R12>-0.896375179291</R12>
+<R20>-0.231824547052</R20>
+<R21>-0.966355502605</R21>
+<R22>-0.111420407891</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<bool name="EnableFluidForces">false</bool>
+<bool name="HasJointOffset">true</bool>
+<Vector3 name="InitialSize">
+<X>0.999999642372</X>
+<Y>1.168670654297</Y>
+<Z>0.999999940395</Z>
+</Vector3>
+<Vector3 name="JointOffset">
+<X>-0.500000715256</X>
+<Y>0.394326686859</Y>
+<Z>0.000000089407</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>http://www.roblox.com/asset/?id=1699715576</url></Content>
+<string name="Name">RightUpperArm</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<token name="RenderFidelity">1</token>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>0.999999642372</X>
+<Y>1.168670654297</Y>
+<Z>0.999999940395</Z>
+</Vector3>
+<float name="Transparency">1.000000000000</float>
+<Vector3 name="Velocity">
+<X>-0.000004935892</X>
+<Y>-0.002752344357</Y>
+<Z>0.003974735737</Z>
+</Vector3>
+</Properties>
+<Item class="Weld" referent="RBX64">
+<Properties>
+<CoordinateFrame name="C1">
+<X>-0.020140171051</X>
+<Y>-0.013184666634</Y>
+<Z>-0.012424089015</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_RightUpperArm_To_Meshes/thanos_ichigiogay.001 (2)</string>
+<Ref name="Part0">RBX63</Ref>
+<Ref name="Part1">RBX8</Ref>
+</Properties>
+</Item>
+<Item class="Motor6D" referent="RBX65">
+<Properties>
+<CoordinateFrame name="C0">
+<X>0.999999940395</X>
+<Y>0.563017129898</Y>
+<Z>0.000000119209</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<CoordinateFrame name="C1">
+<X>-0.500000715256</X>
+<Y>0.394326686859</Y>
+<Z>0.000000089407</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightShoulder</string>
+<Ref name="Part0">RBX66</Ref>
+<Ref name="Part1">RBX63</Ref>
+</Properties>
+</Item>
+<Item class="Vector3Value" referent="RBX67">
+<Properties>
+<string name="Name">OriginalSize</string>
+<Vector3 name="Value">
+<X>0.999999642372</X>
+<Y>1.168670654297</Y>
+<Z>0.999999940395</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX68">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000834465</X>
+<Y>0.584326624870</Y>
+<Z>-0.000000027097</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightShoulderAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX69">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000834465</X>
+<Y>0.584326624870</Y>
+<Z>-0.000000027097</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX70">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000596046</X>
+<Y>-0.334165096283</Y>
+<Z>0.000000089407</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightElbowRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX71">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000596046</X>
+<Y>-0.334165096283</Y>
+<Z>0.000000089407</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX72">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.500000715256</X>
+<Y>0.394326686859</Y>
+<Z>0.000000089407</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightShoulderRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX73">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.500000715256</X>
+<Y>0.394326686859</Y>
+<Z>0.000000089407</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="Folder" referent="RBX74">
+<Properties>
+<string name="Name">UpperTorso_Extra_Parts</string>
+</Properties>
+<Item class="MeshPart" referent="RBX75">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-124.468391418457</X>
+<Y>727.951538085938</Y>
+<Z>790.710266113281</Z>
+<R00>-0.957340419292</R00>
+<R01>0.056365977973</R01>
+<R02>-0.283411681652</R02>
+<R10>-0.000285461487</R10>
+<R11>0.980605721474</R11>
+<R12>0.195990771055</R12>
+<R20>0.288962304592</R20>
+<R21>0.187710821629</R21>
+<R22>-0.938757419586</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>2.090965747833</X>
+<Y>0.966400563717</Y>
+<Z>1.274491429329</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>rbxassetid://126009647244118</url></Content>
+<string name="Name">Meshes/thanos_Torso.046 (7)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>2.090965747833</X>
+<Y>0.966400563717</Y>
+<Z>1.274491429329</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://73104285624972</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000004459313</X>
+<Y>0.001098953537</Y>
+<Z>0.002967664506</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="MeshPart" referent="RBX76">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-124.470344543457</X>
+<Y>727.850402832031</Y>
+<Z>790.703674316406</Z>
+<R00>-0.957340419292</R00>
+<R01>0.056365977973</R01>
+<R02>-0.283411681652</R02>
+<R10>-0.000285461487</R10>
+<R11>0.980605721474</R11>
+<R12>0.195990771055</R12>
+<R20>0.288962304592</R20>
+<R21>0.187710821629</R21>
+<R22>-0.938757419586</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<bool name="DoubleSided">true</bool>
+<Vector3 name="InitialSize">
+<X>2.213073968887</X>
+<Y>1.184920787811</Y>
+<Z>1.427769303322</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1088</token>
+<Content name="MeshId"><url>rbxassetid://130459737043118</url></Content>
+<string name="Name">Meshes/thanos_Torso.001 (4)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>2.213073968887</X>
+<Y>1.184920787811</Y>
+<Z>1.427769303322</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://77153263654028</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000004265003</X>
+<Y>0.001126305200</Y>
+<Z>0.002547960728</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="MeshPart" referent="RBX77">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-124.484123229980</X>
+<Y>727.564636230469</Y>
+<Z>790.654418945312</Z>
+<R00>-0.957340419292</R00>
+<R01>0.056365977973</R01>
+<R02>-0.283411681652</R02>
+<R10>-0.000285461487</R10>
+<R11>0.980605721474</R11>
+<R12>0.195990771055</R12>
+<R20>0.288962304592</R20>
+<R21>0.187710821629</R21>
+<R22>-0.938757419586</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>2.051555156708</X>
+<Y>1.625280618668</Y>
+<Z>1.128862619400</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1312</token>
+<Content name="MeshId"><url>rbxassetid://75681540523582</url></Content>
+<string name="Name">Meshes/thanos_Cube (2)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>2.051555156708</X>
+<Y>1.625280618668</Y>
+<Z>1.128862619400</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://118311205267104</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000003715614</X>
+<Y>0.001330684870</Y>
+<Z>0.001362050418</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="MeshPart" referent="RBX78">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-124.461830139160</X>
+<Y>728.051147460938</Y>
+<Z>790.728332519531</Z>
+<R00>-0.957340419292</R00>
+<R01>0.056365977973</R01>
+<R02>-0.283411681652</R02>
+<R10>-0.000285461487</R10>
+<R11>0.980605721474</R11>
+<R12>0.195990771055</R12>
+<R20>0.288962304592</R20>
+<R21>0.187710821629</R21>
+<R22>-0.938757419586</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<bool name="DoubleSided">true</bool>
+<Vector3 name="InitialSize">
+<X>2.061877727509</X>
+<Y>1.332762479782</Y>
+<Z>1.264515638351</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>rbxassetid://139791363211366</url></Content>
+<string name="Name">Meshes/thanos_Torso.046 (2)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>2.061877727509</X>
+<Y>1.332762479782</Y>
+<Z>1.264515638351</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://80747340998180</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000004650823</X>
+<Y>0.001023991848</Y>
+<Z>0.003381035989</Z>
+</Vector3>
+</Properties>
+<Item class="ParticleEmitter" referent="RBX79">
+<Properties>
+<float name="Brightness">5.000000000000</float>
+<ColorSequence name="Color">0 0.423529 0.701961 1 0 1 0.423529 0.701961 1 0 </ColorSequence>
+<float name="Drag">1.000000000000</float>
+<token name="EmissionDirection">3</token>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.85 1.25 </NumberRange>
+<float name="LightEmission">0.349999994040</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">Specs</string>
+<float name="Rate">55.000000000000</float>
+<NumberRange name="RotSpeed">-50 50 </NumberRange>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="ShapeInOut">2</token>
+<NumberSequence name="Size">0 0.781013 0.781013 1 0 0 </NumberSequence>
+<NumberRange name="Speed">1.20156 2.40312 </NumberRange>
+<Content name="Texture"><url>rbxassetid://13008173055</url></Content>
+<NumberSequence name="Transparency">0 1 0 0.2 0 0 1 0 0 </NumberSequence>
+<float name="ZOffset">-1.000000000000</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX80">
+<Properties>
+<float name="Brightness">5.000000000000</float>
+<ColorSequence name="Color">0 0.423529 0.701961 1 0 1 0.423529 0.701961 1 0 </ColorSequence>
+<float name="Drag">1.000000000000</float>
+<token name="EmissionDirection">3</token>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.25 0.35 </NumberRange>
+<float name="LightEmission">0.349999994040</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">Sparks</string>
+<float name="Rate">6.000000000000</float>
+<token name="ShapeInOut">2</token>
+<NumberSequence name="Size">0 0 0 0.15 2.40312 1.20156 1 0 0 </NumberSequence>
+<NumberRange name="Speed">0 0 </NumberRange>
+<Content name="Texture"><url>rbxassetid://13008221535</url></Content>
+<NumberSequence name="Transparency">0 1 0 0.2 0 0 1 0 0 </NumberSequence>
+<float name="ZOffset">2.000000000000</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX81">
+<Properties>
+<float name="Brightness">5.000000000000</float>
+<ColorSequence name="Color">0 0.176471 0.290196 0.415686 0 1 0.176471 0.290196 0.415686 0 </ColorSequence>
+<float name="Drag">1.000000000000</float>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.85 1.25 </NumberRange>
+<bool name="LockedToPart">true</bool>
+<string name="Name">Smoke</string>
+<float name="Rate">40.000000000000</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 0 0 0.25 2.40312 0 1 4.80623 0 </NumberSequence>
+<NumberRange name="Speed">0 0 </NumberRange>
+<Content name="Texture"><url>rbxassetid://13008153944</url></Content>
+<NumberSequence name="Transparency">0 1 0 0.185 0.8 0 1 1 0 </NumberSequence>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX82">
+<Properties>
+<float name="Brightness">5.000000000000</float>
+<ColorSequence name="Color">0 0.219608 0.286275 0.423529 0 1 0.219608 0.286275 0.423529 0 </ColorSequence>
+<float name="Drag">1.000000000000</float>
+<token name="EmissionDirection">3</token>
+<token name="FlipbookLayout">1</token>
+<token name="FlipbookMode">1</token>
+<bool name="FlipbookStartRandom">true</bool>
+<NumberRange name="Lifetime">0.65 0.85 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">Fragments</string>
+<float name="Rate">55.000000000000</float>
+<NumberRange name="RotSpeed">-50 50 </NumberRange>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<token name="ShapeInOut">2</token>
+<NumberSequence name="Size">0 0 0 0.15 0.300389 0.300389 1 0 0 </NumberSequence>
+<NumberRange name="Speed">1.20156 2.40312 </NumberRange>
+<Content name="Texture"><url>rbxassetid://13008210057</url></Content>
+<float name="ZOffset">-1.000000000000</float>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX83">
+<Properties>
+</Properties>
+<Item class="ParticleEmitter" referent="RBX84">
+<Properties>
+<float name="Brightness">5.000000000000</float>
+<ColorSequence name="Color">0 0.129412 0.313726 0.584314 0 1 0.129412 0.313726 0.584314 0 </ColorSequence>
+<float name="Drag">1.000000000000</float>
+<token name="FlipbookLayout">2</token>
+<token name="FlipbookMode">1</token>
+<NumberRange name="Lifetime">0.45 0.75 </NumberRange>
+<bool name="LockedToPart">true</bool>
+<string name="Name">Shine</string>
+<float name="Rate">40.000000000000</float>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 0 2.40312 0.1 1.52236 2.40312 0.2 2.53447 2.40312 0.3 3.25128 2.40312 0.4 3.7711 2.40312 0.5 4.14878 2.40312 0.6 4.41879 2.40312 0.7 4.60455 2.40312 0.8 4.72297 2.40312 0.9 4.78684 2.40312 1 4.80623 2.40312 </NumberSequence>
+<NumberRange name="Speed">0 0 </NumberRange>
+<Content name="Texture"><url>rbxassetid://13008240253</url></Content>
+<NumberSequence name="Transparency">0 1 0 0.185 0.925 0 1 1 0 </NumberSequence>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX85">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000000000</X>
+<Y>3.595303535461</Y>
+<Z>1.029710769653</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">A1</string>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX86">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000000000</X>
+<Y>0.000000000000</Y>
+<Z>-0.593895912170</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">A0</string>
+</Properties>
+<Item class="Beam" referent="RBX87">
+<Properties>
+<Ref name="Attachment0">RBX86</Ref>
+<Ref name="Attachment1">RBX85</Ref>
+<float name="Brightness">5.000000000000</float>
+<ColorSequence name="Color">0 0.211765 0.345098 0.576471 0 1 0.211765 0.345098 0.576471 0 </ColorSequence>
+<bool name="FaceCamera">true</bool>
+<float name="LightEmission">0.400000005960</float>
+<Content name="Texture"><url>rbxassetid://13008285670</url></Content>
+<float name="TextureLength">0.750000000000</float>
+<float name="TextureSpeed">0.550000011921</float>
+<NumberSequence name="Transparency">0 0 0 0.500904 0 0 0.75 0.76 0 1 1 0 </NumberSequence>
+<float name="Width0">0.000000000000</float>
+<float name="Width1">9.612463951111</float>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX88">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-124.296112060547</X>
+<Y>727.888122558594</Y>
+<Z>791.277160644531</Z>
+<R00>-0.957340419292</R00>
+<R01>0.056365977973</R01>
+<R02>-0.283411681652</R02>
+<R10>-0.000285461487</R10>
+<R11>0.980605721474</R11>
+<R12>0.195990771055</R12>
+<R20>0.288962304592</R20>
+<R21>0.187710821629</R21>
+<R22>-0.938757419586</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>1.454416394234</X>
+<Y>0.449746370316</Y>
+<Z>0.025171518326</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1088</token>
+<Content name="MeshId"><url>rbxassetid://108945103735837</url></Content>
+<string name="Name">Meshes/thanos_Cube.003 (1)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.454416394234</X>
+<Y>0.449746370316</Y>
+<Z>0.025171518326</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://70833246211600</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000004343942</X>
+<Y>-0.001253285678</Y>
+<Z>0.002704496728</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="MeshPart" referent="RBX89">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-124.484848022461</X>
+<Y>727.538818359375</Y>
+<Z>790.651550292969</Z>
+<R00>-0.957340419292</R00>
+<R01>0.056365977973</R01>
+<R02>-0.283411681652</R02>
+<R10>-0.000285461487</R10>
+<R11>0.980605721474</R11>
+<R12>0.195990771055</R12>
+<R20>0.288962304592</R20>
+<R21>0.187710821629</R21>
+<R22>-0.938757419586</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<Vector3 name="InitialSize">
+<X>2.047144412994</X>
+<Y>1.671833395958</Y>
+<Z>1.220588207245</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">1312</token>
+<Content name="MeshId"><url>rbxassetid://95348837728294</url></Content>
+<string name="Name">Meshes/thanos_Cube.001 (1)</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>2.047144412994</X>
+<Y>1.671833395958</Y>
+<Z>1.220588207245</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://129690591188068</url></Content>
+<Vector3 name="Velocity">
+<X>-0.000003665997</X>
+<Y>0.001342588104</Y>
+<Z>0.001254908158</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Part" referent="RBX90">
+<Properties>
+<token name="BottomSurface">0</token>
+<CoordinateFrame name="CFrame">
+<X>-124.461044311523</X>
+<Y>728.839172363281</Y>
+<Z>790.887145996094</Z>
+<R00>-0.943604469299</R00>
+<R01>-0.030742155388</R01>
+<R02>0.329644620419</R02>
+<R10>0.037915721536</R10>
+<R11>0.979094207287</R11>
+<R12>0.199842214584</R12>
+<R20>-0.328896760941</R20>
+<R21>0.201070740819</R21>
+<R22>-0.922712087631</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<bool name="EnableFluidForces">false</bool>
+<bool name="Massless">true</bool>
+<string name="Name">Head</string>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>2.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<token name="TopSurface">0</token>
+<float name="Transparency">1.000000000000</float>
+<Vector3 name="Velocity">
+<X>-0.000006166068</X>
+<Y>0.000364929321</Y>
+<Z>0.006651280448</Z>
+</Vector3>
+</Properties>
+<Item class="Weld" referent="RBX91">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.001342996955</X>
+<Y>-0.130069851875</Y>
+<Z>0.599986255169</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_Head_To_Meshes/thanos_Icosphere.001</string>
+<Ref name="Part0">RBX90</Ref>
+<Ref name="Part1">RBX55</Ref>
+</Properties>
+</Item>
+<Item class="Weld" referent="RBX92">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.001342996955</X>
+<Y>-0.008959770203</Y>
+<Z>0.116564244032</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_Head_To_Meshes/thanos_thanoshead.001 (3)</string>
+<Ref name="Part0">RBX90</Ref>
+<Ref name="Part1">RBX56</Ref>
+</Properties>
+</Item>
+<Item class="Vector3Value" referent="RBX93">
+<Properties>
+<string name="Name">OriginalSize</string>
+<Vector3 name="Value">
+<X>2.000000000000</X>
+<Y>1.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="Motor6D" referent="RBX94">
+<Properties>
+<CoordinateFrame name="C0">
+<X>-0.000000059605</X>
+<Y>0.800017118454</Y>
+<Z>0.000000119209</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<CoordinateFrame name="C1">
+<X>-0.000000000000</X>
+<Y>-0.500000119209</Y>
+<Z>-0.000272244215</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Neck</string>
+<Ref name="Part0">RBX66</Ref>
+<Ref name="Part1">RBX90</Ref>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX95">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000000000</X>
+<Y>-0.500000119209</Y>
+<Z>-0.000272244215</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">NeckRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX96">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000000000</X>
+<Y>-0.500000119209</Y>
+<Z>-0.000272244215</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX97">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000008659</X>
+<Y>0.599999904633</Y>
+<Z>-0.000272244215</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">HatAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX98">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.000000008659</X>
+<Y>0.599999904633</Y>
+<Z>-0.000272244215</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX99">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000008659</X>
+<Y>0.599999904633</Y>
+<Z>-0.000272244215</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">HairAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX100">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.000000008659</X>
+<Y>0.599999904633</Y>
+<Z>-0.000272244215</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX101">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000003936</X>
+<Y>0.000000000000</Y>
+<Z>-0.600272297859</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">FaceFrontAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX102">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.000000003936</X>
+<Y>0.000000000000</Y>
+<Z>-0.600272297859</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX103">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000003936</X>
+<Y>0.000000000000</Y>
+<Z>-0.000272244215</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">FaceCenterAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX104">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.000000003936</X>
+<Y>0.000000000000</Y>
+<Z>-0.000272244215</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="SpecialMesh" referent="RBX105">
+<Properties>
+<Vector3 name="Scale">
+<X>1.250000000000</X>
+<Y>1.250000000000</Y>
+<Z>1.250000000000</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX106">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-124.522705078125</X>
+<Y>726.585876464844</Y>
+<Z>790.530273437500</Z>
+<R00>-0.957340419292</R00>
+<R01>-0.066219806671</R01>
+<R02>-0.281272530556</R02>
+<R10>-0.000285461487</R10>
+<R11>0.973604083061</R11>
+<R12>-0.228243395686</R12>
+<R20>0.288962304592</R20>
+<R21>-0.218426316977</R21>
+<R22>-0.932089447975</R22>
+</CoordinateFrame>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<bool name="EnableFluidForces">false</bool>
+<bool name="HasJointOffset">true</bool>
+<Vector3 name="InitialSize">
+<X>1.999999761581</X>
+<Y>0.400055438280</Y>
+<Z>1.000000119209</Z>
+</Vector3>
+<Vector3 name="JointOffset">
+<X>-0.000000119209</X>
+<Y>-0.199972257018</Y>
+<Z>-0.000000000000</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>http://www.roblox.com/asset/?id=1699715652</url></Content>
+<string name="Name">LowerTorso</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<token name="RenderFidelity">1</token>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.999999761581</X>
+<Y>0.400055438280</Y>
+<Z>1.000000119209</Z>
+</Vector3>
+<float name="Transparency">1.000000000000</float>
+<Vector3 name="Velocity">
+<X>-0.000001834446</X>
+<Y>0.001845805440</Y>
+<Z>-0.002699730219</Z>
+</Vector3>
+</Properties>
+<Item class="Weld" referent="RBX107">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.001465119421</X>
+<Y>-0.146977722645</Y>
+<Z>0.017326999456</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_LowerTorso_To_Meshes/thanos_Cube.005 (1)</string>
+<Ref name="Part0">RBX106</Ref>
+<Ref name="Part1">RBX19</Ref>
+</Properties>
+</Item>
+<Item class="Weld" referent="RBX108">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.001465119421</X>
+<Y>-0.003720700741</Y>
+<Z>0.002262998372</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_LowerTorso_To_Meshes/thanos_Torso.049 (2)</string>
+<Ref name="Part0">RBX106</Ref>
+<Ref name="Part1">RBX20</Ref>
+</Properties>
+</Item>
+<Item class="Weld" referent="RBX109">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.001465119421</X>
+<Y>-0.174816727638</Y>
+<Z>0.038504000753</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_LowerTorso_To_Meshes/thanos_Cube.138 (1)</string>
+<Ref name="Part0">RBX106</Ref>
+<Ref name="Part1">RBX21</Ref>
+</Properties>
+</Item>
+<Item class="Vector3Value" referent="RBX110">
+<Properties>
+<string name="Name">OriginalSize</string>
+<Vector3 name="Value">
+<X>1.999999761581</X>
+<Y>0.400055438280</Y>
+<Z>1.000000119209</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="Motor6D" referent="RBX111">
+<Properties>
+<CoordinateFrame name="C0">
+<X>0.000000000000</X>
+<Y>-1.000000000000</Y>
+<Z>0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<CoordinateFrame name="C1">
+<X>-0.000000119209</X>
+<Y>-0.199972257018</Y>
+<Z>-0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Root</string>
+<Ref name="Part0">RBX2</Ref>
+<Ref name="Part1">RBX106</Ref>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX112">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000146413</X>
+<Y>-0.199972257018</Y>
+<Z>0.500000059605</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">WaistBackAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX113">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000146413</X>
+<Y>-0.199972257018</Y>
+<Z>0.500000059605</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX114">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000132220</X>
+<Y>-0.199972257018</Y>
+<Z>-0.500000059605</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">WaistFrontAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX115">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000132220</X>
+<Y>-0.199972257018</Y>
+<Z>-0.500000059605</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX116">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000422001</X>
+<Y>-0.199972257018</Y>
+<Z>-0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">WaistCenterAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX117">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000422001</X>
+<Y>-0.199972257018</Y>
+<Z>-0.000000000000</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX118">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.499999880791</X>
+<Y>-0.199972257018</Y>
+<Z>-0.000019120856</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightHipRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX119">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.499999880791</X>
+<Y>-0.199972257018</Y>
+<Z>-0.000019120856</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX120">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.500000119209</X>
+<Y>-0.199972257018</Y>
+<Z>-0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftHipRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX121">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.500000119209</X>
+<Y>-0.199972257018</Y>
+<Z>-0.000000000000</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX122">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000119209</X>
+<Y>0.200024917722</Y>
+<Z>0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">WaistRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX123">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000119209</X>
+<Y>0.200024917722</Y>
+<Z>0.000000000000</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX124">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000119209</X>
+<Y>-0.199972257018</Y>
+<Z>-0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RootRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX125">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000119209</X>
+<Y>-0.199972257018</Y>
+<Z>-0.000000000000</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX126">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-125.102523803711</X>
+<Y>725.999877929688</Y>
+<Z>790.613830566406</Z>
+<R00>-0.953844368458</R00>
+<R01>0.271878719330</R01>
+<R02>0.127526432276</R02>
+<R10>0.294560432434</R10>
+<R11>0.929695963860</R11>
+<R12>0.221132710576</R12>
+<R20>-0.058439537883</R20>
+<R21>0.248490452766</R21>
+<R22>-0.966869890690</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<bool name="EnableFluidForces">false</bool>
+<bool name="HasJointOffset">true</bool>
+<Vector3 name="InitialSize">
+<X>1.000000476837</X>
+<Y>1.216568589211</Y>
+<Z>0.999966859818</Z>
+</Vector3>
+<Vector3 name="JointOffset">
+<X>-0.000000000000</X>
+<Y>0.420782268047</Y>
+<Z>-0.000066730063</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>http://www.roblox.com/asset/?id=1699715641</url></Content>
+<string name="Name">RightUpperLeg</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<token name="RenderFidelity">1</token>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.000000476837</X>
+<Y>1.216568589211</Y>
+<Z>0.999966859818</Z>
+</Vector3>
+<float name="Transparency">1.000000000000</float>
+<Vector3 name="Velocity">
+<X>-0.000000709950</X>
+<Y>0.001497935969</Y>
+<Z>-0.005131586920</Z>
+</Vector3>
+</Properties>
+<Item class="Weld" referent="RBX127">
+<Properties>
+<CoordinateFrame name="C1">
+<X>-0.011474967003</X>
+<Y>-0.012950301170</Y>
+<Z>0.030559608713</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_RightUpperLeg_To_Meshes/thanos_LeftLeg.010 (1)</string>
+<Ref name="Part0">RBX126</Ref>
+<Ref name="Part1">RBX6</Ref>
+</Properties>
+</Item>
+<Item class="Vector3Value" referent="RBX128">
+<Properties>
+<string name="Name">OriginalSize</string>
+<Vector3 name="Value">
+<X>1.000000476837</X>
+<Y>1.216568589211</Y>
+<Z>0.999966859818</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="Motor6D" referent="RBX129">
+<Properties>
+<CoordinateFrame name="C0">
+<X>0.499999880791</X>
+<Y>-0.199972257018</Y>
+<Z>-0.000019120856</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<CoordinateFrame name="C1">
+<X>-0.000000000000</X>
+<Y>0.420782268047</Y>
+<Z>-0.000066730063</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightHip</string>
+<Ref name="Part0">RBX106</Ref>
+<Ref name="Part1">RBX126</Ref>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX130">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000000000</X>
+<Y>-0.400946497917</Y>
+<Z>-0.000021876789</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightKneeRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX131">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000000000</X>
+<Y>-0.400946497917</Y>
+<Z>-0.000021876789</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX132">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000000000</X>
+<Y>0.420782268047</Y>
+<Z>-0.000066730063</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightHipRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX133">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000000000</X>
+<Y>0.420782268047</Y>
+<Z>-0.000066730063</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX134">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-125.307121276855</X>
+<Y>725.289184570312</Y>
+<Z>790.371215820312</Z>
+<R00>-0.953844368458</R00>
+<R01>0.252083271742</R01>
+<R02>0.163202464581</R02>
+<R10>0.294560432434</R10>
+<R11>0.891140937805</R11>
+<R12>0.345111638308</R12>
+<R20>-0.058439537883</R20>
+<R21>0.377255797386</R21>
+<R22>-0.924263477325</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<bool name="EnableFluidForces">false</bool>
+<bool name="HasJointOffset">true</bool>
+<Vector3 name="InitialSize">
+<X>0.999999940395</X>
+<Y>1.193092823029</Y>
+<Z>1.000000119209</Z>
+</Vector3>
+<Vector3 name="JointOffset">
+<X>-0.000000000000</X>
+<Y>0.379174292088</Y>
+<Z>0.000025553607</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>http://www.roblox.com/asset/?id=1699715632</url></Content>
+<string name="Name">RightLowerLeg</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<token name="RenderFidelity">1</token>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>0.999999940395</X>
+<Y>1.193092823029</Y>
+<Z>1.000000119209</Z>
+</Vector3>
+<float name="Transparency">1.000000000000</float>
+<Vector3 name="Velocity">
+<X>0.000000657724</X>
+<Y>0.002504376229</Y>
+<Z>-0.008080913685</Z>
+</Vector3>
+</Properties>
+<Item class="Weld" referent="RBX135">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.001221001148</X>
+<Y>0.166855096817</Y>
+<Z>0.001523178071</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_RightLowerLeg_To_Meshes/thanos_LeftLeg.029 (1)</string>
+<Ref name="Part0">RBX134</Ref>
+<Ref name="Part1">RBX10</Ref>
+</Properties>
+</Item>
+<Item class="Weld" referent="RBX136">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.001221001148</X>
+<Y>-0.209505081177</Y>
+<Z>0.122161179781</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_RightLowerLeg_To_Meshes/thanos_LeftLeg.003 (1)</string>
+<Ref name="Part0">RBX134</Ref>
+<Ref name="Part1">RBX11</Ref>
+</Properties>
+</Item>
+<Item class="Vector3Value" referent="RBX137">
+<Properties>
+<string name="Name">OriginalSize</string>
+<Vector3 name="Value">
+<X>0.999999940395</X>
+<Y>1.193092823029</Y>
+<Z>1.000000119209</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="Motor6D" referent="RBX138">
+<Properties>
+<CoordinateFrame name="C0">
+<X>-0.000000000000</X>
+<Y>-0.400946497917</Y>
+<Z>-0.000021876789</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<CoordinateFrame name="C1">
+<X>-0.000000000000</X>
+<Y>0.379174292088</Y>
+<Z>0.000025553607</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightKnee</string>
+<Ref name="Part0">RBX126</Ref>
+<Ref name="Part1">RBX134</Ref>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX139">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000000000</X>
+<Y>-0.547157168388</Y>
+<Z>0.000076268982</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightAnkleRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX140">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000000000</X>
+<Y>-0.547157168388</Y>
+<Z>0.000076268982</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX141">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000000000</X>
+<Y>0.379174292088</Y>
+<Z>0.000025553607</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightKneeRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX142">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000000000</X>
+<Y>0.379174292088</Y>
+<Z>0.000025553607</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX143">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-125.462165832520</X>
+<Y>724.731811523438</Y>
+<Z>790.092468261719</Z>
+<R00>-0.953844368458</R00>
+<R01>0.167849630117</R01>
+<R02>0.249013081193</R02>
+<R10>0.294560432434</R10>
+<R11>0.684312999249</R11>
+<R12>0.667045652866</R12>
+<R20>-0.058439537883</R20>
+<R21>0.709607124329</R21>
+<R22>-0.702169895172</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<bool name="EnableFluidForces">false</bool>
+<bool name="HasJointOffset">true</bool>
+<Vector3 name="InitialSize">
+<X>0.999999940395</X>
+<Y>0.300000190735</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<Vector3 name="JointOffset">
+<X>-0.000000000000</X>
+<Y>0.101939558983</Y>
+<Z>0.000076447795</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>http://www.roblox.com/asset/?id=1699715627</url></Content>
+<string name="Name">RightFoot</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<token name="RenderFidelity">1</token>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>0.999999940395</X>
+<Y>0.300000190735</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<float name="Transparency">1.000000000000</float>
+<Vector3 name="Velocity">
+<X>0.000001731348</X>
+<Y>0.003660860006</Y>
+<Z>-0.010393971577</Z>
+</Vector3>
+</Properties>
+<Item class="Weld" referent="RBX144">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.001465022564</X>
+<Y>-0.015118598938</Y>
+<Z>0.071245998144</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_RightFoot_To_Meshes/thanos_LeftLeg.001 (1)</string>
+<Ref name="Part0">RBX143</Ref>
+<Ref name="Part1">RBX17</Ref>
+</Properties>
+</Item>
+<Item class="Vector3Value" referent="RBX145">
+<Properties>
+<string name="Name">OriginalSize</string>
+<Vector3 name="Value">
+<X>0.999999940395</X>
+<Y>0.300000190735</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="Motor6D" referent="RBX146">
+<Properties>
+<CoordinateFrame name="C0">
+<X>-0.000000000000</X>
+<Y>-0.547157168388</Y>
+<Z>0.000076268982</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<CoordinateFrame name="C1">
+<X>-0.000000000000</X>
+<Y>0.101939558983</Y>
+<Z>0.000076447795</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightAnkle</string>
+<Ref name="Part0">RBX134</Ref>
+<Ref name="Part1">RBX143</Ref>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX147">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000000000</X>
+<Y>0.101939558983</Y>
+<Z>0.000076447795</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightAnkleRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX148">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000000000</X>
+<Y>0.101939558983</Y>
+<Z>0.000076447795</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX149">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-123.893127441406</X>
+<Y>726.007690429688</Y>
+<Z>790.533935546875</Z>
+<R00>-0.912606596947</R00>
+<R01>-0.327162176371</R01>
+<R02>-0.245181649923</R02>
+<R10>-0.236700937152</R10>
+<R11>0.911778807640</R11>
+<R12>-0.335607081652</R12>
+<R20>0.333349347115</R20>
+<R21>-0.248242482543</R21>
+<R22>-0.909534931183</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<bool name="EnableFluidForces">false</bool>
+<bool name="HasJointOffset">true</bool>
+<Vector3 name="InitialSize">
+<X>1.000000357628</X>
+<Y>1.216568589211</Y>
+<Z>0.999999880791</Z>
+</Vector3>
+<Vector3 name="JointOffset">
+<X>0.000000059605</X>
+<Y>0.420782208443</Y>
+<Z>-0.000000163913</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>http://www.roblox.com/asset/?id=1699715616</url></Content>
+<string name="Name">LeftUpperLeg</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<token name="RenderFidelity">1</token>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.000000357628</X>
+<Y>1.216568708420</Y>
+<Z>0.999999880791</Z>
+</Vector3>
+<float name="Transparency">1.000000000000</float>
+<Vector3 name="Velocity">
+<X>-0.000000724049</X>
+<Y>0.001831817091</Y>
+<Z>-0.005099152215</Z>
+</Vector3>
+</Properties>
+<Item class="Weld" referent="RBX150">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.014281928539</X>
+<Y>-0.012950181961</Y>
+<Z>0.030512163416</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_LeftUpperLeg_To_Meshes/thanos_LeftLeg.009 (1)</string>
+<Ref name="Part0">RBX149</Ref>
+<Ref name="Part1">RBX23</Ref>
+</Properties>
+</Item>
+<Item class="Vector3Value" referent="RBX151">
+<Properties>
+<string name="Name">OriginalSize</string>
+<Vector3 name="Value">
+<X>1.000000357628</X>
+<Y>1.216568589211</Y>
+<Z>0.999999880791</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="Motor6D" referent="RBX152">
+<Properties>
+<CoordinateFrame name="C0">
+<X>-0.500000119209</X>
+<Y>-0.199972257018</Y>
+<Z>-0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<CoordinateFrame name="C1">
+<X>0.000000059605</X>
+<Y>0.420782208443</Y>
+<Z>-0.000000163913</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftHip</string>
+<Ref name="Part0">RBX106</Ref>
+<Ref name="Part1">RBX149</Ref>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX153">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000089407</X>
+<Y>-0.401102423668</Y>
+<Z>-0.000000429081</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftKneeRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX154">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.000000089407</X>
+<Y>-0.401102364063</Y>
+<Z>-0.000000429081</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX155">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000059605</X>
+<Y>0.420782208443</Y>
+<Z>-0.000000163913</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftHipRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX156">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.000000059605</X>
+<Y>0.420782148838</Y>
+<Z>-0.000000163913</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX157">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-123.713134765625</X>
+<Y>725.285644531250</Y>
+<Z>790.513977050781</Z>
+<R00>-0.912606596947</R00>
+<R01>-0.128676488996</R01>
+<R02>-0.388061195612</R02>
+<R10>-0.236700937152</R10>
+<R11>0.940214216709</R11>
+<R12>0.244887620211</R12>
+<R20>0.333349347115</R20>
+<R21>0.315340518951</R21>
+<R22>-0.888503432274</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<bool name="EnableFluidForces">false</bool>
+<bool name="HasJointOffset">true</bool>
+<Vector3 name="InitialSize">
+<X>0.999999940395</X>
+<Y>1.193092703819</Y>
+<Z>0.999999523163</Z>
+</Vector3>
+<Vector3 name="JointOffset">
+<X>0.000000029802</X>
+<Y>0.379018485546</Y>
+<Z>-0.000000160861</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>http://www.roblox.com/asset/?id=1699715610</url></Content>
+<string name="Name">LeftLowerLeg</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<token name="RenderFidelity">1</token>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>0.999999940395</X>
+<Y>1.193092823029</Y>
+<Z>0.999999523163</Z>
+</Vector3>
+<float name="Transparency">1.000000000000</float>
+<Vector3 name="Velocity">
+<X>0.000000662906</X>
+<Y>0.001914989087</Y>
+<Z>-0.008095586672</Z>
+</Vector3>
+</Properties>
+<Item class="Weld" referent="RBX158">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.001587003469</X>
+<Y>0.166855096817</Y>
+<Z>0.001522894949</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_LeftLowerLeg_To_Meshes/thanos_LeftLeg.006 (1)</string>
+<Ref name="Part0">RBX157</Ref>
+<Ref name="Part1">RBX27</Ref>
+</Properties>
+</Item>
+<Item class="Weld" referent="RBX159">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.001587003469</X>
+<Y>-0.209505081177</Y>
+<Z>0.122160896659</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_LeftLowerLeg_To_Meshes/thanos_LeftLeg.007 (1)</string>
+<Ref name="Part0">RBX157</Ref>
+<Ref name="Part1">RBX28</Ref>
+</Properties>
+</Item>
+<Item class="Vector3Value" referent="RBX160">
+<Properties>
+<string name="Name">OriginalSize</string>
+<Vector3 name="Value">
+<X>0.999999940395</X>
+<Y>1.193092703819</Y>
+<Z>0.999999523163</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="Motor6D" referent="RBX161">
+<Properties>
+<CoordinateFrame name="C0">
+<X>0.000000089407</X>
+<Y>-0.401102423668</Y>
+<Z>-0.000000429081</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<CoordinateFrame name="C1">
+<X>0.000000029802</X>
+<Y>0.379018485546</Y>
+<Z>-0.000000160861</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftKnee</string>
+<Ref name="Part0">RBX149</Ref>
+<Ref name="Part1">RBX157</Ref>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX162">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000119209</X>
+<Y>-0.547157227993</Y>
+<Z>-0.000002214016</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftAnkleRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX163">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000119209</X>
+<Y>-0.547157168388</Y>
+<Z>-0.000002214016</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX164">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000029802</X>
+<Y>0.379018485546</Y>
+<Z>-0.000000160861</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftKneeRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX165">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.000000029802</X>
+<Y>0.379018425941</Y>
+<Z>-0.000000160861</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX166">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-123.643943786621</X>
+<Y>724.689697265625</Y>
+<Z>790.280212402344</Z>
+<R00>-0.912606596947</R00>
+<R01>0.011957637966</R01>
+<R02>-0.408663868904</R02>
+<R10>-0.236700937152</R10>
+<R11>0.799554288387</R11>
+<R12>0.551983356476</R12>
+<R20>0.333349347115</R20>
+<R21>0.600474715233</R21>
+<R22>-0.726848065853</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<bool name="EnableFluidForces">false</bool>
+<bool name="HasJointOffset">true</bool>
+<Vector3 name="InitialSize">
+<X>1.000000000000</X>
+<Y>0.300000190735</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<Vector3 name="JointOffset">
+<X>-0.000000178814</X>
+<Y>0.101939693093</Y>
+<Z>-0.000001722278</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>http://www.roblox.com/asset/?id=1699715602</url></Content>
+<string name="Name">LeftFoot</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<token name="RenderFidelity">1</token>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>1.000000000000</X>
+<Y>0.300000220537</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<float name="Transparency">1.000000000000</float>
+<Vector3 name="Velocity">
+<X>0.000001810103</X>
+<Y>0.002885227790</Y>
+<Z>-0.010568723083</Z>
+</Vector3>
+</Properties>
+<Item class="Weld" referent="RBX167">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.001465052366</X>
+<Y>-0.015118837357</Y>
+<Z>0.071245402098</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_LeftFoot_To_Meshes/thanos_LeftLeg.005 (1)</string>
+<Ref name="Part0">RBX166</Ref>
+<Ref name="Part1">RBX52</Ref>
+</Properties>
+</Item>
+<Item class="Vector3Value" referent="RBX168">
+<Properties>
+<string name="Name">OriginalSize</string>
+<Vector3 name="Value">
+<X>1.000000000000</X>
+<Y>0.300000190735</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="Motor6D" referent="RBX169">
+<Properties>
+<CoordinateFrame name="C0">
+<X>-0.000000119209</X>
+<Y>-0.547157227993</Y>
+<Z>-0.000002214016</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<CoordinateFrame name="C1">
+<X>-0.000000178814</X>
+<Y>0.101939693093</Y>
+<Z>-0.000001722278</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftAnkle</string>
+<Ref name="Part0">RBX157</Ref>
+<Ref name="Part1">RBX166</Ref>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX170">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000178814</X>
+<Y>0.101939693093</Y>
+<Z>-0.000001722278</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftAnkleRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX171">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000178814</X>
+<Y>0.101939678192</Y>
+<Z>-0.000001722278</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX66">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-124.490859985352</X>
+<Y>727.565063476562</Y>
+<Z>790.636718750000</Z>
+<R00>-0.957340419292</R00>
+<R01>0.056365977973</R01>
+<R02>-0.283411681652</R02>
+<R10>-0.000285461487</R10>
+<R11>0.980605721474</R11>
+<R12>0.195990771055</R12>
+<R20>0.288962304592</R20>
+<R21>0.187710821629</R21>
+<R22>-0.938757419586</R22>
+</CoordinateFrame>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<bool name="EnableFluidForces">false</bool>
+<bool name="HasJointOffset">true</bool>
+<Vector3 name="InitialSize">
+<X>2.000000000000</X>
+<Y>1.600034236908</Y>
+<Z>1.000000357628</Z>
+</Vector3>
+<Vector3 name="JointOffset">
+<X>-0.000000059605</X>
+<Y>-0.799985706806</Y>
+<Z>0.000000119209</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>http://www.roblox.com/asset/?id=1699715593</url></Content>
+<string name="Name">UpperTorso</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<token name="RenderFidelity">1</token>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>2.000000000000</X>
+<Y>1.600034236908</Y>
+<Z>1.000000357628</Z>
+</Vector3>
+<float name="Transparency">1.000000000000</float>
+<Vector3 name="Velocity">
+<X>-0.000003716234</X>
+<Y>0.001404126408</Y>
+<Z>0.001363823423</Z>
+</Vector3>
+</Properties>
+<Item class="Weld" referent="RBX172">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.000366054475</X>
+<Y>-0.394080102444</Y>
+<Z>-0.000327117741</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_UpperTorso_To_Meshes/thanos_Torso.046 (7)</string>
+<Ref name="Part0">RBX66</Ref>
+<Ref name="Part1">RBX75</Ref>
+</Properties>
+</Item>
+<Item class="Weld" referent="RBX173">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.000366054475</X>
+<Y>-0.293540120125</Y>
+<Z>0.012765880674</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_UpperTorso_To_Meshes/thanos_Torso.001 (4)</string>
+<Ref name="Part0">RBX66</Ref>
+<Ref name="Part1">RBX76</Ref>
+</Properties>
+</Item>
+<Item class="Weld" referent="RBX174">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.001343056560</X>
+<Y>-0.003257110715</Y>
+<Z>0.018597880378</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_UpperTorso_To_Meshes/thanos_Cube (2)</string>
+<Ref name="Part0">RBX66</Ref>
+<Ref name="Part1">RBX77</Ref>
+</Properties>
+</Item>
+<Item class="Weld" referent="RBX175">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.001465059817</X>
+<Y>-0.495489120483</Y>
+<Z>-0.001066118479</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_UpperTorso_To_Meshes/thanos_Torso.046 (2)</string>
+<Ref name="Part0">RBX66</Ref>
+<Ref name="Part1">RBX78</Ref>
+</Properties>
+</Item>
+<Item class="Weld" referent="RBX176">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.001465059817</X>
+<Y>-0.447995126247</Y>
+<Z>0.593111872673</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_UpperTorso_To_Meshes/thanos_Cube.003 (1)</string>
+<Ref name="Part0">RBX66</Ref>
+<Ref name="Part1">RBX88</Ref>
+</Properties>
+</Item>
+<Item class="Weld" referent="RBX177">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.001465059817</X>
+<Y>0.022629886866</Y>
+<Z>0.020765880123</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_UpperTorso_To_Meshes/thanos_Cube.001 (1)</string>
+<Ref name="Part0">RBX66</Ref>
+<Ref name="Part1">RBX89</Ref>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX178">
+<Properties>
+<ColorSequence name="Color">0 0 0 0 0 1 0.164706 0.133333 0.247059 0 </ColorSequence>
+<NumberRange name="Lifetime">0.48 0.48 </NumberRange>
+<float name="LightInfluence">1.000000000000</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">fire4</string>
+<float name="Rate">70.000000000000</float>
+<NumberRange name="RotSpeed">-100 100 </NumberRange>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 3 0 1 3 0 </NumberSequence>
+<NumberRange name="Speed">1 1 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>-360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://5407035714</url></Content>
+<NumberSequence name="Transparency">0 1 0 0.298052 0 0 0.698561 0 0 1 1 0 </NumberSequence>
+<float name="ZOffset">-1.000000000000</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX179">
+<Properties>
+<ColorSequence name="Color">0 0 0 0 0 1 0 0 0 0 </ColorSequence>
+<NumberRange name="Lifetime">0.48 0.48 </NumberRange>
+<float name="LightInfluence">1.000000000000</float>
+<bool name="LockedToPart">true</bool>
+<string name="Name">fire3</string>
+<float name="Rate">70.000000000000</float>
+<NumberRange name="RotSpeed">-100 100 </NumberRange>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 3 0 1 3 0 </NumberSequence>
+<NumberRange name="Speed">1 1 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>-360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://5407030718</url></Content>
+<NumberSequence name="Transparency">0 1 0 0.300593 0 0 0.700254 0 0 1 1 0 </NumberSequence>
+<float name="ZOffset">-1.000000000000</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX180">
+<Properties>
+<ColorSequence name="Color">0 0.133333 0.0941176 0.223529 0 0.324459 0.131337 0.0927082 0.220182 0 1 0 0 0 0 </ColorSequence>
+<NumberRange name="Lifetime">0.48 0.48 </NumberRange>
+<bool name="LockedToPart">true</bool>
+<string name="Name">fire2</string>
+<float name="Rate">70.000000000000</float>
+<NumberRange name="RotSpeed">-100 100 </NumberRange>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 3 0 1 3 0 </NumberSequence>
+<NumberRange name="Speed">1 1 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>-360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://5407029762</url></Content>
+<NumberSequence name="Transparency">0 1 0 0.302286 0 0 0.699407 0 0 1 1 0 </NumberSequence>
+<float name="ZOffset">-1.000000000000</float>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX181">
+<Properties>
+<ColorSequence name="Color">0 0.160784 0.121569 0.219608 0 0.319468 0.155434 0.117523 0.2123 0 1 0 0 0 0 </ColorSequence>
+<NumberRange name="Lifetime">0.48 0.48 </NumberRange>
+<bool name="LockedToPart">true</bool>
+<string name="Name">fire</string>
+<float name="Rate">70.000000000000</float>
+<NumberRange name="RotSpeed">-100 100 </NumberRange>
+<NumberRange name="Rotation">-360 360 </NumberRange>
+<NumberSequence name="Size">0 3 0 1 3 0 </NumberSequence>
+<NumberRange name="Speed">1 1 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>-360.000000000000</X>
+<Y>360.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>rbxassetid://5406968633</url></Content>
+<NumberSequence name="Transparency">0 1 0 0.301439 0 0 0.701101 0 0 1 1 0 </NumberSequence>
+<float name="ZOffset">-1.000000000000</float>
+</Properties>
+</Item>
+<Item class="Vector3Value" referent="RBX182">
+<Properties>
+<string name="Name">OriginalSize</string>
+<Vector3 name="Value">
+<X>2.000000000000</X>
+<Y>1.600034236908</Y>
+<Z>1.000000357628</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="Motor6D" referent="RBX183">
+<Properties>
+<CoordinateFrame name="C0">
+<X>-0.000000119209</X>
+<Y>0.200024917722</Y>
+<Z>0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<CoordinateFrame name="C1">
+<X>-0.000000059605</X>
+<Y>-0.799985706806</Y>
+<Z>0.000000119209</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Waist</string>
+<Ref name="Part0">RBX106</Ref>
+<Ref name="Part1">RBX66</Ref>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX184">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000050586</X>
+<Y>0.800017118454</Y>
+<Z>0.000000071117</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">NeckAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX185">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000050586</X>
+<Y>0.800017118454</Y>
+<Z>0.000000071117</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX186">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.999999940395</X>
+<Y>0.800016760826</Y>
+<Z>0.000000046130</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightCollarAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX187">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.999999940395</X>
+<Y>0.800016760826</Y>
+<Z>0.000000046130</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX188">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.999999880791</X>
+<Y>0.800016999245</Y>
+<Z>-0.000000072740</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftCollarAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX189">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.999999880791</X>
+<Y>0.800016999245</Y>
+<Z>-0.000000072740</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX190">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000059605</X>
+<Y>-0.199985682964</Y>
+<Z>0.500000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">BodyBackAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX191">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000059605</X>
+<Y>-0.199985682964</Y>
+<Z>0.500000000000</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX192">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000059605</X>
+<Y>-0.199985682964</Y>
+<Z>-0.499999880791</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">BodyFrontAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX193">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000059605</X>
+<Y>-0.199985682964</Y>
+<Z>-0.499999880791</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX194">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.999999940395</X>
+<Y>0.563017129898</Y>
+<Z>0.000000119209</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightShoulderRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX195">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.999999940395</X>
+<Y>0.563017129898</Y>
+<Z>0.000000119209</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX196">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-1.000000000000</X>
+<Y>0.563017129898</Y>
+<Z>0.000000119209</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftShoulderRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX197">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-1.000000000000</X>
+<Y>0.563017129898</Y>
+<Z>0.000000119209</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX198">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000059605</X>
+<Y>0.800017118454</Y>
+<Z>0.000000119209</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">NeckRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX199">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000059605</X>
+<Y>0.800017118454</Y>
+<Z>0.000000119209</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX200">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-0.000000059605</X>
+<Y>-0.799985706806</Y>
+<Z>0.000000119209</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">WaistRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX201">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>-0.000000059605</X>
+<Y>-0.799985706806</Y>
+<Z>0.000000119209</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX202">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-125.783149719238</X>
+<Y>728.425537109375</Y>
+<Z>792.034301757812</Z>
+<R00>-0.315308272839</R00>
+<R01>-0.353879600763</R01>
+<R02>0.880539655685</R02>
+<R10>-0.173270836473</R10>
+<R11>-0.890805602074</R11>
+<R12>-0.420051038265</R12>
+<R20>0.933036983013</R20>
+<R21>-0.285017430782</R21>
+<R22>0.219561323524</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<bool name="EnableFluidForces">false</bool>
+<bool name="HasJointOffset">true</bool>
+<Vector3 name="InitialSize">
+<X>0.999999761581</X>
+<Y>1.051918029785</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<Vector3 name="JointOffset">
+<X>0.000000119209</X>
+<Y>0.258579492569</Y>
+<Z>0.000000000000</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>http://www.roblox.com/asset/?id=1699715562</url></Content>
+<string name="Name">RightLowerArm</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<token name="RenderFidelity">1</token>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>0.999999761581</X>
+<Y>1.051918029785</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<float name="Transparency">1.000000000000</float>
+<Vector3 name="Velocity">
+<X>-0.000005384654</X>
+<Y>-0.004398220684</Y>
+<Z>0.004934709985</Z>
+</Vector3>
+</Properties>
+<Item class="Weld" referent="RBX203">
+<Properties>
+<CoordinateFrame name="C1">
+<X>-0.024169921875</X>
+<Y>-0.025164261460</Y>
+<Z>0.005985999480</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_RightLowerArm_To_Meshes/thanos_ichigiogay.003 (2)</string>
+<Ref name="Part0">RBX202</Ref>
+<Ref name="Part1">RBX13</Ref>
+</Properties>
+</Item>
+<Item class="Motor6D" referent="RBX204">
+<Properties>
+<CoordinateFrame name="C0">
+<X>-0.000000596046</X>
+<Y>-0.334165096283</Y>
+<Z>0.000000089407</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<CoordinateFrame name="C1">
+<X>0.000000119209</X>
+<Y>0.258579492569</Y>
+<Z>0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightElbow</string>
+<Ref name="Part0">RBX63</Ref>
+<Ref name="Part1">RBX202</Ref>
+</Properties>
+</Item>
+<Item class="Vector3Value" referent="RBX205">
+<Properties>
+<string name="Name">OriginalSize</string>
+<Vector3 name="Value">
+<X>0.999999761581</X>
+<Y>1.051918029785</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX206">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000119209</X>
+<Y>-0.500928699970</Y>
+<Z>-0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightWristRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX207">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.000000119209</X>
+<Y>-0.500928699970</Y>
+<Z>-0.000000000000</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX208">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000119209</X>
+<Y>0.258579492569</Y>
+<Z>0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightElbowRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX209">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.000000119209</X>
+<Y>0.258579492569</Y>
+<Z>0.000000000000</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX210">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-125.549102783203</X>
+<Y>728.981872558594</Y>
+<Z>792.160034179688</Z>
+<R00>-0.135978013277</R00>
+<R01>-0.454048544168</R01>
+<R02>0.880539655685</R02>
+<R10>0.219884648919</R10>
+<R11>-0.880459070206</R11>
+<R12>-0.420051038265</R12>
+<R20>0.966002523899</R20>
+<R21>0.136499345303</R21>
+<R22>0.219561323524</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<bool name="EnableFluidForces">false</bool>
+<bool name="HasJointOffset">true</bool>
+<Vector3 name="InitialSize">
+<X>0.999999880791</X>
+<Y>0.300030678511</Y>
+<Z>0.999999880791</Z>
+</Vector3>
+<Vector3 name="JointOffset">
+<X>0.000000357628</X>
+<Y>0.125045403838</Y>
+<Z>0.000000059605</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>http://www.roblox.com/asset/?id=1699715557</url></Content>
+<string name="Name">RightHand</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<token name="RenderFidelity">1</token>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>0.999999880791</X>
+<Y>0.300030678511</Y>
+<Z>0.999999880791</Z>
+</Vector3>
+<float name="Transparency">1.000000000000</float>
+<Vector3 name="Velocity">
+<X>-0.000006454551</X>
+<Y>-0.004919551313</Y>
+<Z>0.007243462838</Z>
+</Vector3>
+</Properties>
+<Item class="Trail" referent="RBX211">
+<Properties>
+<ColorSequence name="Color">0 0.584314 0.290196 1 0 1 0.584314 0.290196 1 0 </ColorSequence>
+<bool name="Enabled">false</bool>
+<bool name="FaceCamera">true</bool>
+<float name="Lifetime">0.500000000000</float>
+<float name="LightEmission">0.300000011921</float>
+<float name="LightInfluence">0.300000011921</float>
+<string name="Name">Erase</string>
+<NumberSequence name="Transparency">0 1 0 0.501534 0 0 1 1 0 </NumberSequence>
+<NumberSequence name="WidthScale">0 0 0 0.5 1 0 1 0 0 </NumberSequence>
+</Properties>
+</Item>
+<Item class="Weld" referent="RBX212">
+<Properties>
+<CoordinateFrame name="C1">
+<X>-0.023559212685</X>
+<Y>-0.005907356739</Y>
+<Z>0.003195939586</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_RightHand_To_Meshes/thanos_ichigiogay.010 (2)</string>
+<Ref name="Part0">RBX210</Ref>
+<Ref name="Part1">RBX15</Ref>
+</Properties>
+</Item>
+<Item class="Vector3Value" referent="RBX213">
+<Properties>
+<string name="Name">OriginalSize</string>
+<Vector3 name="Value">
+<X>0.999999880791</X>
+<Y>0.300030678511</Y>
+<Z>0.999999880791</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="Motor6D" referent="RBX214">
+<Properties>
+<CoordinateFrame name="C0">
+<X>0.000000119209</X>
+<Y>-0.500928699970</Y>
+<Z>-0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<CoordinateFrame name="C1">
+<X>0.000000357628</X>
+<Y>0.125045403838</Y>
+<Z>0.000000059605</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightWrist</string>
+<Ref name="Part0">RBX202</Ref>
+<Ref name="Part1">RBX210</Ref>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX215">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000000000</X>
+<Y>-0.149954512715</Y>
+<Z>-0.000000146306</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightGripAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX216">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.000000000000</X>
+<Y>-0.149954512715</Y>
+<Z>-0.000000146306</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX217">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000357628</X>
+<Y>0.125045403838</Y>
+<Z>0.000000059605</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RightWristRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX218">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.000000357628</X>
+<Y>0.125045403838</Y>
+<Z>0.000000059605</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX219">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-123.349365234375</X>
+<Y>727.938232421875</Y>
+<Z>789.861694335938</Z>
+<R00>-0.500987052917</R00>
+<R01>0.248704403639</R01>
+<R02>-0.828949987888</R02>
+<R10>-0.307341516018</R10>
+<R11>0.844263494015</R11>
+<R12>0.439044833183</R12>
+<R20>0.809044539928</R20>
+<R21>0.474726587534</R21>
+<R22>-0.346527963877</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<bool name="EnableFluidForces">false</bool>
+<bool name="HasJointOffset">true</bool>
+<Vector3 name="InitialSize">
+<X>0.999999761581</X>
+<Y>1.168670654297</Y>
+<Z>0.999999940395</Z>
+</Vector3>
+<Vector3 name="JointOffset">
+<X>0.500000357628</X>
+<Y>0.394326686859</Y>
+<Z>0.000000089407</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>http://www.roblox.com/asset/?id=1699715550</url></Content>
+<string name="Name">LeftUpperArm</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<token name="RenderFidelity">1</token>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>0.999999761581</X>
+<Y>1.168670654297</Y>
+<Z>0.999999940395</Z>
+</Vector3>
+<float name="Transparency">1.000000000000</float>
+<Vector3 name="Velocity">
+<X>-0.000004424146</X>
+<Y>0.004622612149</Y>
+<Z>0.002912459662</Z>
+</Vector3>
+</Properties>
+<Item class="Weld" referent="RBX220">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.022704720497</X>
+<Y>-0.013184666634</Y>
+<Z>-0.012424089015</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_LeftUpperArm_To_Meshes/thanos_ichigiogay.002 (2)</string>
+<Ref name="Part0">RBX219</Ref>
+<Ref name="Part1">RBX25</Ref>
+</Properties>
+</Item>
+<Item class="Vector3Value" referent="RBX221">
+<Properties>
+<string name="Name">OriginalSize</string>
+<Vector3 name="Value">
+<X>0.999999761581</X>
+<Y>1.168670654297</Y>
+<Z>0.999999940395</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="Motor6D" referent="RBX222">
+<Properties>
+<CoordinateFrame name="C0">
+<X>-1.000000000000</X>
+<Y>0.563017129898</Y>
+<Z>0.000000119209</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<CoordinateFrame name="C1">
+<X>0.500000357628</X>
+<Y>0.394326686859</Y>
+<Z>0.000000089407</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftShoulder</string>
+<Ref name="Part0">RBX66</Ref>
+<Ref name="Part1">RBX219</Ref>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX223">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000238419</X>
+<Y>0.584326624870</Y>
+<Z>-0.000000027097</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftShoulderAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX224">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.000000238419</X>
+<Y>0.584326624870</Y>
+<Z>-0.000000027097</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX225">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000479221344</X>
+<Y>-0.334056377411</Y>
+<Z>0.000000089407</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftElbowRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX226">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.000479221344</X>
+<Y>-0.334056377411</Y>
+<Z>0.000000089407</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX227">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.500000357628</X>
+<Y>0.394326686859</Y>
+<Z>0.000000089407</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftShoulderRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX228">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.500000357628</X>
+<Y>0.394326686859</Y>
+<Z>0.000000089407</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX229">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-123.352989196777</X>
+<Y>727.413757324219</Y>
+<Z>789.660217285156</Z>
+<R00>-0.500987052917</R00>
+<R01>-0.307153820992</R01>
+<R02>-0.809115886688</R02>
+<R10>-0.307341516018</R10>
+<R11>0.937107264996</R11>
+<R12>-0.165442258120</R12>
+<R20>0.809044539928</R20>
+<R21>0.165790498257</R21>
+<R22>-0.563879847527</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<bool name="EnableFluidForces">false</bool>
+<bool name="HasJointOffset">true</bool>
+<Vector3 name="InitialSize">
+<X>0.999999642372</X>
+<Y>1.051918029785</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<Vector3 name="JointOffset">
+<X>0.000478625298</X>
+<Y>0.258688211441</Y>
+<Z>0.000000000000</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>http://www.roblox.com/asset/?id=1699715541</url></Content>
+<string name="Name">LeftLowerArm</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<token name="RenderFidelity">1</token>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>0.999999642372</X>
+<Y>1.051918029785</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<float name="Transparency">1.000000000000</float>
+<Vector3 name="Velocity">
+<X>-0.000003414580</X>
+<Y>0.005458720028</Y>
+<Z>0.000735927140</Z>
+</Vector3>
+</Properties>
+<Item class="Weld" referent="RBX230">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.026367306709</X>
+<Y>0.192350745201</Y>
+<Z>0.010469999164</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_LeftLowerArm_To_Meshes/thanos_ichigiogay.016</string>
+<Ref name="Part0">RBX229</Ref>
+<Ref name="Part1">RBX30</Ref>
+</Properties>
+</Item>
+<Item class="Weld" referent="RBX231">
+<Properties>
+<CoordinateFrame name="C1">
+<X>-0.586304306984</X>
+<Y>-0.052540749311</Y>
+<Z>0.014606999233</Z>
+<R00>-1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>-1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_LeftLowerArm_To_Meshes/thanos_ichigiogay.014 (1)</string>
+<Ref name="Part0">RBX229</Ref>
+<Ref name="Part1">RBX31</Ref>
+</Properties>
+</Item>
+<Item class="Weld" referent="RBX232">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.560425281525</X>
+<Y>0.449443757534</Y>
+<Z>0.112216003239</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_LeftLowerArm_To_Meshes/thanos_ichigiogay.013 (1)</string>
+<Ref name="Part0">RBX229</Ref>
+<Ref name="Part1">RBX34</Ref>
+</Properties>
+</Item>
+<Item class="Weld" referent="RBX233">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.002930283546</X>
+<Y>0.425063729286</Y>
+<Z>0.599241971970</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_LeftLowerArm_To_Meshes/thanos_ichigiogay.015 (1)</string>
+<Ref name="Part0">RBX229</Ref>
+<Ref name="Part1">RBX37</Ref>
+</Properties>
+</Item>
+<Item class="Weld" referent="RBX234">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.539917349815</X>
+<Y>0.429200768471</Y>
+<Z>0.293977975845</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_LeftLowerArm_To_Meshes/thanos_ichigiogay.012 (1)</string>
+<Ref name="Part0">RBX229</Ref>
+<Ref name="Part1">RBX40</Ref>
+</Properties>
+</Item>
+<Item class="Weld" referent="RBX235">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.560425281525</X>
+<Y>0.449583768845</Y>
+<Z>-0.090861998498</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_LeftLowerArm_To_Meshes/thanos_ichigiogay.011 (1)</string>
+<Ref name="Part0">RBX229</Ref>
+<Ref name="Part1">RBX43</Ref>
+</Properties>
+</Item>
+<Item class="Weld" referent="RBX236">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.539917349815</X>
+<Y>0.429460763931</Y>
+<Z>-0.272624015808</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_LeftLowerArm_To_Meshes/thanos_ichigiogay.007 (1)</string>
+<Ref name="Part0">RBX229</Ref>
+<Ref name="Part1">RBX46</Ref>
+</Properties>
+</Item>
+<Item class="Vector3Value" referent="RBX237">
+<Properties>
+<string name="Name">OriginalSize</string>
+<Vector3 name="Value">
+<X>0.999999642372</X>
+<Y>1.051918029785</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="Motor6D" referent="RBX238">
+<Properties>
+<CoordinateFrame name="C0">
+<X>0.000479221344</X>
+<Y>-0.334056377411</Y>
+<Z>0.000000089407</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<CoordinateFrame name="C1">
+<X>0.000478625298</X>
+<Y>0.258688211441</Y>
+<Z>0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftElbow</string>
+<Ref name="Part0">RBX219</Ref>
+<Ref name="Part1">RBX229</Ref>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX239">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000478625298</X>
+<Y>-0.500928699970</Y>
+<Z>0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftWristRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX240">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.000478625298</X>
+<Y>-0.500928699970</Y>
+<Z>0.000000000000</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX241">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000478625298</X>
+<Y>0.258688211441</Y>
+<Z>0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftElbowRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX242">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.000478625298</X>
+<Y>0.258688211441</Y>
+<Z>0.000000000000</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX243">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-123.180572509766</X>
+<Y>726.820922851562</Y>
+<Z>789.586791992188</Z>
+<R00>-0.568682014942</R00>
+<R01>-0.148095443845</R01>
+<R02>-0.809115886688</R02>
+<R10>-0.021379858255</R10>
+<R11>0.985987722874</R11>
+<R12>-0.165442258120</R12>
+<R20>0.822279512882</R20>
+<R21>-0.076785221696</R21>
+<R22>-0.563879847527</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<bool name="EnableFluidForces">false</bool>
+<bool name="HasJointOffset">true</bool>
+<Vector3 name="InitialSize">
+<X>0.999999761581</X>
+<Y>0.300030678511</Y>
+<Z>0.999999880791</Z>
+</Vector3>
+<Vector3 name="JointOffset">
+<X>0.000478982925</X>
+<Y>0.125045403838</Y>
+<Z>0.000000059605</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<Content name="MeshId"><url>http://www.roblox.com/asset/?id=1699715537</url></Content>
+<string name="Name">LeftHand</string>
+<SharedString name="PhysicalConfigData">RjhBNUU3RDhGNTY0OTg2Rg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<token name="RenderFidelity">1</token>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>0.999999761581</X>
+<Y>0.300030678511</Y>
+<Z>0.999999880791</Z>
+</Vector3>
+<float name="Transparency">1.000000000000</float>
+<Vector3 name="Velocity">
+<X>-0.000002275177</X>
+<Y>0.005763760768</Y>
+<Z>-0.001724289963</Z>
+</Vector3>
+</Properties>
+<Item class="Weld" referent="RBX244">
+<Properties>
+<CoordinateFrame name="C1">
+<X>0.040404915810</X>
+<Y>0.001323640347</Y>
+<Z>0.003238940611</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Extra_Part_Weld_LeftHand_To_Meshes/thanos_ichigiogay.008 (3)</string>
+<Ref name="Part0">RBX243</Ref>
+<Ref name="Part1">RBX50</Ref>
+</Properties>
+</Item>
+<Item class="Vector3Value" referent="RBX245">
+<Properties>
+<string name="Name">OriginalSize</string>
+<Vector3 name="Value">
+<X>0.999999761581</X>
+<Y>0.300030678511</Y>
+<Z>0.999999880791</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="Motor6D" referent="RBX246">
+<Properties>
+<CoordinateFrame name="C0">
+<X>0.000478625298</X>
+<Y>-0.500928699970</Y>
+<Z>0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<CoordinateFrame name="C1">
+<X>0.000478982925</X>
+<Y>0.125045403838</Y>
+<Z>0.000000059605</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftWrist</string>
+<Ref name="Part0">RBX229</Ref>
+<Ref name="Part1">RBX243</Ref>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX247">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000000000</X>
+<Y>-0.149954512715</Y>
+<Z>-0.000000146306</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>1.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>-1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftGripAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX248">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.000000000000</X>
+<Y>-0.149954512715</Y>
+<Z>-0.000000146306</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+<Item class="Attachment" referent="RBX249">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000478982925</X>
+<Y>0.125045403838</Y>
+<Z>0.000000059605</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">LeftWristRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX250">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.000478982925</X>
+<Y>0.125045403838</Y>
+<Z>0.000000059605</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+</Item>
+<Item class="Part" referent="RBX2">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>-124.509460449219</X>
+<Y>727.236083984375</Y>
+<Z>790.574768066406</Z>
+<R00>-0.959502577782</R00>
+<R01>0.000000084050</R01>
+<R02>0.281699746847</R02>
+<R10>0.000278445892</R10>
+<R11>0.999999523163</R11>
+<R12>0.000948121247</R12>
+<R20>-0.281699627638</R20>
+<R21>0.000988162938</R21>
+<R22>-0.959502160549</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<string name="CollisionGroup">Stands</string>
+<int name="CollisionGroupId">5</int>
+<PhysicalProperties name="CustomPhysicalProperties">
+<CustomPhysics>true</CustomPhysics>
+<Density>0.000099999997</Density>
+<Friction>0.000000000000</Friction>
+<Elasticity>0.000000000000</Elasticity>
+<FrictionWeight>0.000000000000</FrictionWeight>
+<ElasticityWeight>0.000000000000</ElasticityWeight>
+</PhysicalProperties>
+<bool name="EnableFluidForces">false</bool>
+<string name="Name">HumanoidRootPart</string>
+<Vector3 name="RotVelocity">
+<X>0.004149925429</X>
+<Y>-0.000000011329</Y>
+<Z>0.000001920555</Z>
+</Vector3>
+<Vector3 name="Size">
+<X>2.000000000000</X>
+<Y>2.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+<float name="Transparency">1.000000000000</float>
+<Vector3 name="Velocity">
+<X>-0.000003083709</X>
+<Y>0.001661181450</Y>
+<Z>-0.000001417320</Z>
+</Vector3>
+</Properties>
+<Item class="Attachment" referent="RBX251">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000000000</X>
+<Y>-0.349999994040</Y>
+<Z>0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">StandAttach</string>
+</Properties>
+<Item class="AlignOrientation" referent="RBX252">
+<Properties>
+<Ref name="Attachment0">RBX251</Ref>
+<Ref name="Attachment1">RBX253</Ref>
+<float name="MaxTorque">20000.000000000000</float>
+<float name="Responsiveness">70.000000000000</float>
+</Properties>
+</Item>
+<Item class="AlignPosition" referent="RBX254">
+<Properties>
+<bool name="ApplyAtCenterOfMass">true</bool>
+<Ref name="Attachment0">RBX251</Ref>
+<Ref name="Attachment1">RBX253</Ref>
+<float name="MaxForce">20000.000000000000</float>
+<float name="Responsiveness">70.000000000000</float>
+</Properties>
+</Item>
+</Item>
+<Item class="Vector3Value" referent="RBX255">
+<Properties>
+<string name="Name">OriginalSize</string>
+<Vector3 name="Value">
+<X>2.000000000000</X>
+<Y>2.000000000000</Y>
+<Z>1.000000000000</Z>
+</Vector3>
+</Properties>
+</Item>
+<Item class="Attachment" referent="RBX256">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>0.000000000000</X>
+<Y>-1.000000000000</Y>
+<Z>0.000000000000</Z>
+<R00>1.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>1.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>1.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">RootRigAttachment</string>
+</Properties>
+<Item class="Vector3Value" referent="RBX257">
+<Properties>
+<string name="Name">OriginalPosition</string>
+<Vector3 name="Value">
+<X>0.000000000000</X>
+<Y>-0.349999994040</Y>
+<Z>0.000000000000</Z>
+</Vector3>
+</Properties>
+</Item>
+</Item>
+</Item>
+</Item>
+<SharedStrings>
+<SharedString md5="RjhBNUU3RDhGNTY0OTg2Rg==">Q1NHUEhTAAAAAEJMT0NL</SharedString>
+</SharedStrings>
+</roblox>
