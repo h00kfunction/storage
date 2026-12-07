@@ -1,0 +1,141 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+<Meta name="ExplicitAutoJoints">true</Meta>
+<External>null</External>
+<External>nil</External>
+<Item class="Tool" referent="RBX1">
+<Properties>
+<bool name="CanBeDropped">false</bool>
+<CoordinateFrame name="Grip">
+<X>0.000000000000</X>
+<Y>0.000000003714</Y>
+<Z>-0.084960937500</Z>
+<R00>0.000000000000</R00>
+<R01>0.000000000000</R01>
+<R02>-1.000000000000</R02>
+<R10>-1.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>0.000000000000</R12>
+<R20>0.000000000000</R20>
+<R21>1.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Eye of The Saint&apos;s Corpse</string>
+<bool name="RequiresHandle">false</bool>
+<string name="ToolTip">A Halloween 2022 reskin of the &quot;Steel Ball&quot;, specifically for the &quot;Spin&quot; fighting style!</string>
+</Properties>
+<Item class="Script" referent="RBX2">
+<Properties>
+<string name="Name">ToolScript</string>
+</Properties>
+<Item class="Animation" referent="RBX3">
+<Properties>
+<Content name="AnimationId"><url>rbxassetid://11291231254</url></Content>
+<string name="Name">Idle</string>
+</Properties>
+</Item>
+</Item>
+<Item class="MeshPart" referent="RBX4">
+<Properties>
+<CoordinateFrame name="CFrame">
+<X>15.142369270325</X>
+<Y>78.310844421387</Y>
+<Z>-564.689147949219</Z>
+<R00>-0.000081062317</R00>
+<R01>1.000000000000</R01>
+<R02>-0.000081062317</R02>
+<R10>-0.000081062317</R10>
+<R11>0.000081062317</R11>
+<R12>1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000081062317</R21>
+<R22>0.000081062317</R22>
+</CoordinateFrame>
+<bool name="CanCollide">false</bool>
+<bool name="EnableFluidForces">false</bool>
+<Vector3 name="InitialSize">
+<X>2.000000000000</X>
+<Y>2.000000000000</Y>
+<Z>2.092367172241</Z>
+</Vector3>
+<bool name="Massless">true</bool>
+<token name="Material">816</token>
+<Content name="MeshId"><url>rbxassetid://11266302041</url></Content>
+<string name="Name">Hand</string>
+<SharedString name="PhysicalConfigData">NkUxNDUwNzAxRUI1QTM2Qg==</SharedString>
+<BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
+<Vector3 name="Size">
+<X>0.855000019073</X>
+<Y>0.852999985218</Y>
+<Z>0.855000019073</Z>
+</Vector3>
+<Content name="TextureID"><url>rbxassetid://11266301996</url></Content>
+</Properties>
+<Item class="Motor6D" referent="RBX5">
+<Properties>
+<CoordinateFrame name="C0">
+<X>0.000000000000</X>
+<Y>-0.500000000000</Y>
+<Z>0.000000000000</Z>
+<R00>0.000000000000</R00>
+<R01>1.000000000000</R01>
+<R02>0.000000000000</R02>
+<R10>0.000000000000</R10>
+<R11>0.000000000000</R11>
+<R12>1.000000000000</R12>
+<R20>1.000000000000</R20>
+<R21>0.000000000000</R21>
+<R22>0.000000000000</R22>
+</CoordinateFrame>
+<string name="Name">Weld</string>
+<Ref name="Part1">RBX4</Ref>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX6">
+<Properties>
+<float name="Brightness">2.000000000000</float>
+<ColorSequence name="Color">0 1 0.752941 0.00392157 0 1 1 0.752941 0.00392157 0 </ColorSequence>
+<token name="EmissionDirection">5</token>
+<NumberRange name="Lifetime">0.2 1 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<string name="Name">1</string>
+<token name="Orientation">3</token>
+<float name="Rate">8.000000000000</float>
+<NumberRange name="RotSpeed">-1500 1500 </NumberRange>
+<NumberRange name="Rotation">90 90 </NumberRange>
+<NumberSequence name="Size">0 0.5 0.5 1 0.5 0.5 </NumberSequence>
+<NumberRange name="Speed">0.001 0.001 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>40.000000000000</X>
+<Y>40.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>https://assetgame.roblox.com/asset/?id=11037067294&amp;assetName=some_cresent</url></Content>
+<NumberSequence name="Transparency">0 0 0 1 1 0 </NumberSequence>
+</Properties>
+</Item>
+<Item class="ParticleEmitter" referent="RBX7">
+<Properties>
+<float name="Brightness">2.000000000000</float>
+<ColorSequence name="Color">0 1 0.333333 0 0 1 1 0.333333 0 0 </ColorSequence>
+<token name="EmissionDirection">5</token>
+<NumberRange name="Lifetime">0.2 0.4 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<string name="Name">2</string>
+<token name="Orientation">3</token>
+<float name="Rate">2.000000000000</float>
+<NumberRange name="RotSpeed">-2000 -1000 </NumberRange>
+<NumberRange name="Rotation">90 90 </NumberRange>
+<NumberRange name="Speed">0.001 0.001 </NumberRange>
+<Vector2 name="SpreadAngle">
+<X>20.000000000000</X>
+<Y>20.000000000000</Y>
+</Vector2>
+<Content name="Texture"><url>https://assetgame.roblox.com/asset/?id=11037067294&amp;assetName=some_cresent</url></Content>
+<NumberSequence name="Transparency">0 0 0 1 1 0 </NumberSequence>
+</Properties>
+</Item>
+</Item>
+</Item>
+<SharedStrings>
+<SharedString md5="NkUxNDUwNzAxRUI1QTM2Qg==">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</SharedString>
+</SharedStrings>
+</roblox>
