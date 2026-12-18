@@ -7,7 +7,19 @@
 <string name="Name">StandMorph</string>
 <Ref name="PrimaryPart">RBX2</Ref>
 </Properties>
-<Item class="Humanoid" referent="RBX3">
+<Item class="StringValue" referent="RBX3">
+<Properties>
+<string name="Name">StandSkin</string>
+<string name="Value">Golden Retribution</string>
+</Properties>
+</Item>
+<Item class="StringValue" referent="RBX4">
+<Properties>
+<string name="Name">Stand Name</string>
+<string name="Value">Tusk ACT 4</string>
+</Properties>
+</Item>
+<Item class="Humanoid" referent="RBX5">
 <Properties>
 <token name="DisplayDistanceType">2</token>
 <float name="Health_XML">100.000000000000</float>
@@ -16,38 +28,26 @@
 <token name="RigType">1</token>
 <Ref name="RootPart">RBX2</Ref>
 </Properties>
-<Item class="Animator" referent="RBX4">
+<Item class="Animator" referent="RBX6">
 <Properties>
 </Properties>
 </Item>
-</Item>
-<Item class="StringValue" referent="RBX5">
-<Properties>
-<string name="Name">StandSkin</string>
-<string name="Value">Golden Retribution</string>
-</Properties>
-</Item>
-<Item class="StringValue" referent="RBX6">
-<Properties>
-<string name="Name">Stand Name</string>
-<string name="Value">Tusk ACT 4</string>
-</Properties>
 </Item>
 <Item class="Part" referent="RBX2">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-587.220703125000</X>
-<Y>11.626953125000</Y>
-<Z>373.591796875000</Z>
-<R00>0.903003513813</R00>
-<R01>-0.000055196331</R01>
-<R02>0.429633110762</R02>
-<R10>0.000470758125</R10>
-<R11>0.999999523163</R11>
-<R12>-0.000860967091</R12>
-<R20>-0.429632872343</R20>
-<R21>0.000979709672</R21>
-<R22>0.903003096581</R22>
+<X>-603.507812500000</X>
+<Y>11.751953125000</Y>
+<Z>384.121093750000</Z>
+<R00>0.438961416483</R00>
+<R01>0.000034896784</R01>
+<R02>-0.898505985737</R02>
+<R10>-0.001065047109</R10>
+<R11>0.999999403954</R11>
+<R12>-0.000481485680</R12>
+<R20>0.898505389690</R20>
+<R21>0.001168304705</R21>
+<R22>0.438961148262</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -56,8 +56,8 @@
 <bool name="Massless">true</bool>
 <string name="Name">HumanoidRootPart</string>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -126,18 +126,18 @@
 <Item class="MeshPart" referent="RBX12">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-590.014099121094</X>
-<Y>11.426077842712</Y>
-<Z>373.060791015625</Z>
-<R00>0.750102698803</R00>
-<R01>0.608004570007</R01>
-<R02>-0.260147303343</R02>
-<R10>-0.635429382324</R10>
-<R11>0.771622478962</R11>
-<R12>-0.028780862689</R12>
-<R20>0.183236569166</R20>
-<R21>0.186893805861</R21>
-<R22>0.965139985085</R22>
+<X>-602.992919921875</X>
+<Y>11.600291252136</Y>
+<Z>381.315521240234</Z>
+<R00>-0.180590346456</R00>
+<R01>-0.184176594019</R01>
+<R02>-0.966160655022</R02>
+<R10>-0.641920626163</R10>
+<R11>0.766327023506</R11>
+<R12>-0.026097998023</R12>
+<R20>0.745201528072</R20>
+<R21>0.615485370159</R21>
+<R22>-0.256618052721</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -161,8 +161,8 @@
 <BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
 <token name="RenderFidelity">2</token>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -172,9 +172,9 @@
 </Vector3>
 <float name="Transparency">1.000000000000</float>
 <Vector3 name="Velocity">
-<X>-0.000259280205</X>
-<Y>-0.003111362457</Y>
-<Z>0.002540966496</Z>
+<X>0.000000000000</X>
+<Y>0.002831106074</Y>
+<Z>-0.000153042143</Z>
 </Vector3>
 </Properties>
 <Item class="Attachment" referent="RBX13">
@@ -219,18 +219,18 @@
 <Item class="MeshPart" referent="RBX15">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-589.563598632812</X>
-<Y>11.997838973999</Y>
-<Z>373.199279785156</Z>
-<R00>0.750102698803</R00>
-<R01>0.608004570007</R01>
-<R02>-0.260147303343</R02>
-<R10>-0.635429382324</R10>
-<R11>0.771622478962</R11>
-<R12>-0.028780862689</R12>
-<R20>0.183236569166</R20>
-<R21>0.186893805861</R21>
-<R22>0.965139985085</R22>
+<X>-603.129394531250</X>
+<Y>12.168128967285</Y>
+<Z>381.771575927734</Z>
+<R00>-0.180590346456</R00>
+<R01>-0.184176594019</R01>
+<R02>-0.966160655022</R02>
+<R10>-0.641920626163</R10>
+<R11>0.766327023506</R11>
+<R12>-0.026097998023</R12>
+<R20>0.745201528072</R20>
+<R21>0.615485370159</R21>
+<R22>-0.256618052721</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -254,8 +254,8 @@
 <BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
 <token name="RenderFidelity">2</token>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -265,9 +265,9 @@
 </Vector3>
 <float name="Transparency">1.000000000000</float>
 <Vector3 name="Velocity">
-<X>-0.000191658735</X>
-<Y>-0.002299904823</Y>
-<Z>-0.001029167324</Z>
+<X>0.000000000000</X>
+<Y>0.002370900940</Y>
+<Z>0.000419963500</Z>
 </Vector3>
 </Properties>
 <Item class="Attachment" referent="RBX16">
@@ -347,18 +347,18 @@
 <Item class="MeshPart" referent="RBX19">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-589.120971679688</X>
-<Y>12.525486946106</Y>
-<Z>373.216918945312</Z>
-<R00>0.750102698803</R00>
-<R01>0.661199271679</R01>
-<R02>-0.012716427445</R02>
-<R10>-0.635429382324</R10>
-<R11>0.725929081440</R11>
-<R12>0.263166338205</R12>
-<R20>0.183236569166</R20>
-<R21>-0.189321398735</R21>
-<R22>0.964666724205</R22>
+<X>-603.143127441406</X>
+<Y>12.691344261169</Y>
+<Z>382.218902587891</Z>
+<R00>-0.180590346456</R00>
+<R01>0.198589175940</R01>
+<R02>-0.963301479816</R02>
+<R10>-0.641920626163</R10>
+<R11>0.718256711960</R11>
+<R12>0.268413007259</R12>
+<R20>0.745201528072</R20>
+<R21>0.666835844517</R21>
+<R22>-0.002231761813</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -382,8 +382,8 @@
 <BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
 <token name="RenderFidelity">2</token>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -393,9 +393,9 @@
 </Vector3>
 <float name="Transparency">1.000000000000</float>
 <Vector3 name="Velocity">
-<X>-0.000183045864</X>
-<Y>-0.002196550369</Y>
-<Z>-0.004336981103</Z>
+<X>0.000000000000</X>
+<Y>0.001919503091</Y>
+<Z>0.000947940629</Z>
 </Vector3>
 </Properties>
 <Item class="Attachment" referent="RBX20">
@@ -513,18 +513,18 @@
 <Item class="MeshPart" referent="RBX25">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-584.436157226562</X>
-<Y>11.322012901306</Y>
-<Z>373.477416992188</Z>
-<R00>0.797880232334</R00>
-<R01>-0.569068670273</R01>
-<R02>0.198866754770</R02>
-<R10>0.589531064034</R10>
-<R11>0.805490374565</R11>
-<R12>-0.060320392251</R12>
-<R20>-0.125858828425</R20>
-<R21>0.165366545320</R21>
-<R22>0.978168368340</R22>
+<X>-603.354003906250</X>
+<Y>11.484865188599</Y>
+<Z>386.910522460938</Z>
+<R00>0.138444900513</R00>
+<R01>-0.173831194639</R01>
+<R02>-0.974995374680</R02>
+<R10>0.592409431934</R10>
+<R11>0.803464412689</R11>
+<R12>-0.059129595757</R12>
+<R20>0.793652653694</R20>
+<R21>-0.569410145283</R21>
+<R22>0.214214742184</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -548,8 +548,8 @@
 <BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
 <token name="RenderFidelity">2</token>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -559,9 +559,9 @@
 </Vector3>
 <float name="Transparency">1.000000000000</float>
 <Vector3 name="Velocity">
-<X>-0.000055849552</X>
-<Y>-0.000670194626</Y>
-<Z>0.000427117571</Z>
+<X>0.000000000000</X>
+<Y>-0.002814815380</Y>
+<Z>-0.000269518699</Z>
 </Vector3>
 </Properties>
 <Item class="Attachment" referent="RBX26">
@@ -606,18 +606,18 @@
 <Item class="MeshPart" referent="RBX28">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-584.857849121094</X>
-<Y>11.918870925903</Y>
-<Z>373.599945068359</Z>
-<R00>0.797880232334</R00>
-<R01>-0.569068670273</R01>
-<R02>0.198866754770</R02>
-<R10>0.589531064034</R10>
-<R11>0.805490374565</R11>
-<R12>-0.060320392251</R12>
-<R20>-0.125858828425</R20>
-<R21>0.165366545320</R21>
-<R22>0.978168368340</R22>
+<X>-603.482788085938</X>
+<Y>12.080221176147</Y>
+<Z>386.488586425781</Z>
+<R00>0.138444900513</R00>
+<R01>-0.173831194639</R01>
+<R02>-0.974995374680</R02>
+<R10>0.592409431934</R10>
+<R11>0.803464412689</R11>
+<R12>-0.059129595757</R12>
+<R20>0.793652653694</R20>
+<R21>-0.569410145283</R21>
+<R22>0.214214742184</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -641,8 +641,8 @@
 <BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
 <token name="RenderFidelity">2</token>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -652,9 +652,9 @@
 </Vector3>
 <float name="Transparency">1.000000000000</float>
 <Vector3 name="Velocity">
-<X>0.000003978610</X>
-<Y>0.000047743320</Y>
-<Z>-0.002864193171</Z>
+<X>0.000000000000</X>
+<Y>-0.002389039379</Y>
+<Z>0.000331255666</Z>
 </Vector3>
 </Properties>
 <Item class="Attachment" referent="RBX29">
@@ -734,18 +734,18 @@
 <Item class="MeshPart" referent="RBX32">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-585.267272949219</X>
-<Y>12.475963592529</Y>
-<Z>373.613494873047</Z>
-<R00>0.797880232334</R00>
-<R01>-0.602797210217</R01>
-<R02>-0.004763007164</R02>
-<R10>0.589531064034</R10>
-<R11>0.778622210026</R11>
-<R12>0.214943587780</R12>
-<R20>-0.125858828425</R20>
-<R21>-0.174307182431</R21>
-<R22>0.976614832878</R22>
+<X>-603.500610351562</X>
+<Y>12.635396003723</Y>
+<Z>386.077331542969</Z>
+<R00>0.138444900513</R00>
+<R01>0.171380311251</R01>
+<R02>-0.975429177284</R02>
+<R10>0.592409431934</R10>
+<R11>0.774949252605</R11>
+<R12>0.220238566399</R12>
+<R20>0.793652653694</R20>
+<R21>-0.608344256878</R21>
+<R22>0.005760461092</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -769,8 +769,8 @@
 <BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
 <token name="RenderFidelity">2</token>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -780,9 +780,9 @@
 </Vector3>
 <float name="Transparency">1.000000000000</float>
 <Vector3 name="Velocity">
-<X>0.000010594726</X>
-<Y>0.000127136707</Y>
-<Z>-0.005928494036</Z>
+<X>0.000000000000</X>
+<Y>-0.001974041574</Y>
+<Z>0.000891483156</Z>
 </Vector3>
 </Properties>
 <Item class="Attachment" referent="RBX33">
@@ -881,18 +881,18 @@
 <Item class="MeshPart" referent="RBX37">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-587.202575683594</X>
-<Y>11.874765396118</Y>
-<Z>373.473571777344</Z>
-<R00>0.988443315029</R00>
-<R01>0.015880636871</R01>
-<R02>-0.150756821036</R02>
-<R10>-0.000097004930</R10>
-<R11>0.994563639164</R11>
-<R12>0.104130774736</R12>
-<R20>0.151590883732</R20>
-<R21>-0.102912738919</R21>
-<R22>0.983071327209</R22>
+<X>-603.385009765625</X>
+<Y>12.032654762268</Y>
+<Z>384.138977050781</Z>
+<R00>-0.141346693039</R00>
+<R01>0.108479097486</R01>
+<R02>-0.983998835087</R02>
+<R10>-0.001154691796</R10>
+<R11>0.993959486485</R11>
+<R12>0.109743058681</R12>
+<R20>0.989959657192</R20>
+<R21>0.016648031771</R21>
+<R22>-0.140367627144</R22>
 </CoordinateFrame>
 <string name="CollisionGroup">Stands</string>
 <int name="CollisionGroupId">2</int>
@@ -915,8 +915,8 @@
 <BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
 <token name="RenderFidelity">2</token>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -926,9 +926,9 @@
 </Vector3>
 <float name="Transparency">1.000000000000</float>
 <Vector3 name="Velocity">
-<X>-0.000057727098</X>
-<Y>-0.000692725182</Y>
-<Z>-0.001460876316</Z>
+<X>0.000000000000</X>
+<Y>-0.000018046057</Y>
+<Z>0.000283256348</Z>
 </Vector3>
 </Properties>
 <Item class="Attachment" referent="RBX38">
@@ -1230,18 +1230,18 @@
 <Item class="MeshPart" referent="RBX52">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-588.340393066406</X>
-<Y>8.337688446045</Y>
-<Z>373.514190673828</Z>
-<R00>0.928209781647</R00>
-<R01>0.203355133533</R01>
-<R02>0.311565905809</R02>
-<R10>-0.220176652074</R10>
-<R11>0.975267052650</R11>
-<R12>0.019400462508</R12>
-<R20>-0.299914777279</R20>
-<R21>-0.086607210338</R21>
-<R22>0.950026512146</R22>
+<X>-603.447998046875</X>
+<Y>8.498175621033</Y>
+<Z>382.997772216797</Z>
+<R00>0.309285759926</R00>
+<R01>0.094381183386</R01>
+<R02>-0.946274101734</R02>
+<R10>-0.221613362432</R10>
+<R11>0.974819421768</R11>
+<R12>0.024794891477</R12>
+<R20>0.924786567688</R20>
+<R21>0.202038273215</R21>
+<R22>0.322413921356</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -1265,8 +1265,8 @@
 <BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
 <token name="RenderFidelity">2</token>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -1276,9 +1276,9 @@
 </Vector3>
 <float name="Transparency">1.000000000000</float>
 <Vector3 name="Velocity">
-<X>-0.000037893653</X>
-<Y>-0.000454723835</Y>
-<Z>0.019819758832</Z>
+<X>0.000000000000</X>
+<Y>0.001133544953</Y>
+<Z>-0.003283390310</Z>
 </Vector3>
 </Properties>
 <Item class="Attachment" referent="RBX53">
@@ -1304,18 +1304,18 @@
 <Item class="MeshPart" referent="RBX54">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-588.184143066406</X>
-<Y>9.087039947510</Y>
-<Z>373.447631835938</Z>
-<R00>0.928209781647</R00>
-<R01>0.203355133533</R01>
-<R02>0.311565905809</R02>
-<R10>-0.220176652074</R10>
-<R11>0.975267052650</R11>
-<R12>0.019400462508</R12>
-<R20>-0.299914777279</R20>
-<R21>-0.086607210338</R21>
-<R22>0.950026512146</R22>
+<X>-603.375488281250</X>
+<Y>9.247182846069</Y>
+<Z>383.153015136719</Z>
+<R00>0.309285759926</R00>
+<R01>0.094381183386</R01>
+<R02>-0.946274101734</R02>
+<R10>-0.221613362432</R10>
+<R11>0.974819421768</R11>
+<R12>0.024794891477</R12>
+<R20>0.924786567688</R20>
+<R21>0.202038273215</R21>
+<R22>0.322413921356</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -1339,8 +1339,8 @@
 <BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
 <token name="RenderFidelity">2</token>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -1350,9 +1350,9 @@
 </Vector3>
 <float name="Transparency">1.000000000000</float>
 <Vector3 name="Velocity">
-<X>-0.000070393085</X>
-<Y>-0.000844717026</Y>
-<Z>0.015352733433</Z>
+<X>0.000000000000</X>
+<Y>0.000976889161</Y>
+<Z>-0.002527566394</Z>
 </Vector3>
 </Properties>
 <Item class="Attachment" referent="RBX55">
@@ -1432,18 +1432,18 @@
 <Item class="MeshPart" referent="RBX58">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-587.972534179688</X>
-<Y>9.981481552124</Y>
-<Z>373.445983886719</Z>
-<R00>0.928209781647</R00>
-<R01>0.259653180838</R01>
-<R02>0.266471087933</R02>
-<R10>-0.220176652074</R10>
-<R11>0.960681974888</R11>
-<R12>-0.169151753187</R12>
-<R20>-0.299914777279</R20>
-<R21>0.098337627947</R21>
-<R22>0.948884010315</R22>
+<X>-603.369812011719</X>
+<Y>10.141049385071</Y>
+<Z>383.365325927734</Z>
+<R00>0.309285759926</R00>
+<R01>-0.098062440753</R01>
+<R02>-0.945899724960</R02>
+<R10>-0.221613362432</R10>
+<R11>0.959850907326</R11>
+<R12>-0.171970829368</R12>
+<R20>0.924786567688</R20>
+<R21>0.262812137604</R21>
+<R22>0.275136291981</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -1467,8 +1467,8 @@
 <BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
 <token name="RenderFidelity">2</token>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -1478,9 +1478,9 @@
 </Vector3>
 <float name="Transparency">1.000000000000</float>
 <Vector3 name="Velocity">
-<X>-0.000071197748</X>
-<Y>-0.000854372978</Y>
-<Z>0.010008540004</Z>
+<X>0.000000000000</X>
+<Y>0.000762646087</Y>
+<Z>-0.001625564648</Z>
 </Vector3>
 </Properties>
 <Item class="Attachment" referent="RBX59">
@@ -1560,18 +1560,18 @@
 <Item class="MeshPart" referent="RBX62">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-586.220458984375</X>
-<Y>8.320073127747</Y>
-<Z>373.729675292969</Z>
-<R00>0.885398507118</R00>
-<R01>-0.127622127533</R01>
-<R02>-0.446969985962</R02>
-<R10>0.165149033070</R10>
-<R11>0.985202848911</R11>
-<R12>0.045839846134</R12>
-<R20>0.434505879879</R20>
-<R21>-0.114403180778</R21>
-<R22>0.893373727798</R22>
+<X>-603.634582519531</X>
+<Y>8.478378295898</Y>
+<Z>385.120513916016</Z>
+<R00>-0.425146788359</R00>
+<R01>0.114052191377</R01>
+<R02>-0.897910118103</R02>
+<R10>0.164498329163</R10>
+<R11>0.985244810581</R11>
+<R12>0.047257944942</R12>
+<R20>0.890051066875</R20>
+<R21>-0.127613097429</R21>
+<R22>-0.437635064125</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -1595,8 +1595,8 @@
 <BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
 <token name="RenderFidelity">2</token>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -1606,9 +1606,9 @@
 </Vector3>
 <float name="Transparency">1.000000000000</float>
 <Vector3 name="Velocity">
-<X>0.000067323446</X>
-<Y>0.000807881355</Y>
-<Z>0.018887849525</Z>
+<X>0.000000000000</X>
+<Y>-0.001008515945</Y>
+<Z>-0.003303367877</Z>
 </Vector3>
 </Properties>
 <Item class="Attachment" referent="RBX63">
@@ -1634,18 +1634,18 @@
 <Item class="MeshPart" referent="RBX64">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-586.318542480469</X>
-<Y>9.077057838440</Y>
-<Z>373.641784667969</Z>
-<R00>0.885398507118</R00>
-<R01>-0.127622127533</R01>
-<R02>-0.446969985962</R02>
-<R10>0.165149033070</R10>
-<R11>0.985202848911</R11>
-<R12>0.045839846134</R12>
-<R20>0.434505879879</R20>
-<R21>-0.114403180778</R21>
-<R22>0.893373727798</R22>
+<X>-603.546936035156</X>
+<Y>9.235395431519</Y>
+<Z>385.022460937500</Z>
+<R00>-0.425146788359</R00>
+<R01>0.114052191377</R01>
+<R02>-0.897910118103</R02>
+<R10>0.164498329163</R10>
+<R11>0.985244810581</R11>
+<R12>0.047257944942</R12>
+<R20>0.890051066875</R20>
+<R21>-0.127613097429</R21>
+<R22>-0.437635064125</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -1669,8 +1669,8 @@
 <BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
 <token name="RenderFidelity">2</token>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -1680,9 +1680,9 @@
 </Vector3>
 <float name="Transparency">1.000000000000</float>
 <Vector3 name="Velocity">
-<X>0.000024408102</X>
-<Y>0.000292897224</Y>
-<Z>0.014500284567</Z>
+<X>0.000000000000</X>
+<Y>-0.000909570605</Y>
+<Z>-0.002539461013</Z>
 </Vector3>
 </Properties>
 <Item class="Attachment" referent="RBX65">
@@ -1762,18 +1762,18 @@
 <Item class="MeshPart" referent="RBX68">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-586.481506347656</X>
-<Y>9.978707313538</Y>
-<Z>373.631134033203</Z>
-<R00>0.885398507118</R00>
-<R01>-0.234071388841</R01>
-<R02>-0.401597023010</R02>
-<R10>0.165149033070</R10>
-<R11>0.965998232365</R11>
-<R12>-0.198930352926</R12>
-<R20>0.434505879879</R20>
-<R21>0.109809286892</R21>
-<R22>0.893950045109</R22>
+<X>-603.538940429688</X>
+<Y>10.136818885803</Y>
+<Z>384.859680175781</Z>
+<R00>-0.425146788359</R00>
+<R01>-0.115647301078</R01>
+<R02>-0.897706031799</R02>
+<R10>0.164498329163</R10>
+<R11>0.965414583683</R11>
+<R12>-0.202275037766</R12>
+<R20>0.890051066875</R20>
+<R21>-0.233667686582</R21>
+<R22>-0.391419142485</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -1797,8 +1797,8 @@
 <BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
 <token name="RenderFidelity">2</token>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -1808,9 +1808,9 @@
 </Vector3>
 <float name="Transparency">1.000000000000</float>
 <Vector3 name="Velocity">
-<X>0.000019207597</X>
-<Y>0.000230491161</Y>
-<Z>0.009296754375</Z>
+<X>0.000000000000</X>
+<Y>-0.000745308353</Y>
+<Z>-0.001629833598</Z>
 </Vector3>
 </Properties>
 <Item class="Attachment" referent="RBX69">
@@ -1890,18 +1890,18 @@
 <Item class="MeshPart" referent="RBX48">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-587.219116210938</X>
-<Y>10.696376800537</Y>
-<Z>373.580841064453</Z>
-<R00>0.988443315029</R00>
-<R01>0.006449029781</R01>
-<R02>-0.151453703642</R02>
-<R10>-0.000097004930</R10>
-<R11>0.999121367931</R11>
-<R12>0.041910395026</R12>
-<R20>0.151590883732</R20>
-<R21>-0.041411358863</R21>
-<R22>0.987575471401</R22>
+<X>-603.497802734375</X>
+<Y>10.854850769043</Y>
+<Z>384.121490478516</Z>
+<R00>-0.141346693039</R00>
+<R01>0.042490143329</R01>
+<R02>-0.989048004150</R02>
+<R10>-0.001154691796</R10>
+<R11>0.999070823193</R11>
+<R12>0.043085753918</R12>
+<R20>0.989959657192</R20>
+<R21>0.007232071832</R21>
+<R22>-0.141166299582</R22>
 </CoordinateFrame>
 <string name="CollisionGroup">Stands</string>
 <int name="CollisionGroupId">2</int>
@@ -1924,8 +1924,8 @@
 <BinaryString name="PhysicsData"><![CDATA[]]></BinaryString>
 <token name="RenderFidelity">2</token>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -1935,9 +1935,9 @@
 </Vector3>
 <float name="Transparency">1.000000000000</float>
 <Vector3 name="Velocity">
-<X>-0.000005349517</X>
-<Y>-0.000064194202</Y>
-<Z>0.005451820791</Z>
+<X>0.000000000000</X>
+<Y>-0.000000400339</Y>
+<Z>-0.000905266905</Z>
 </Vector3>
 </Properties>
 <Item class="Attachment" referent="RBX72">
@@ -2202,18 +2202,18 @@
 <Properties>
 <token name="BottomSurface">0</token>
 <CoordinateFrame name="CFrame">
-<X>-586.903076171875</X>
-<Y>13.432400703430</Y>
-<Z>373.107238769531</Z>
-<R00>0.967276573181</R00>
-<R01>0.015206007287</R01>
-<R02>0.253268361092</R02>
-<R10>-0.041349723935</R10>
-<R11>0.994304835796</R11>
-<R12>0.098224699497</R12>
-<R20>-0.250332385302</R20>
-<R21>-0.105483025312</R21>
-<R22>0.962396562099</R22>
+<X>-603.000122070312</X>
+<Y>13.590231895447</Y>
+<Z>384.435729980469</Z>
+<R00>0.260100483894</R00>
+<R01>0.116190671921</R01>
+<R02>-0.958565473557</R02>
+<R10>-0.044547174126</R10>
+<R11>0.993120729923</R11>
+<R12>0.108291625977</R12>
+<R20>0.964553654194</R20>
+<R21>0.014534681104</R21>
+<R22>0.263487100601</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -2222,8 +2222,8 @@
 <bool name="Massless">true</bool>
 <string name="Name">Head</string>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -2234,9 +2234,9 @@
 <token name="TopSurface">0</token>
 <float name="Transparency">1.000000000000</float>
 <Vector3 name="Velocity">
-<X>-0.000236600637</X>
-<Y>-0.002839207649</Y>
-<Z>-0.010733885691</Z>
+<X>0.000000000000</X>
+<Y>-0.000317499769</Y>
+<Z>0.001855009003</Z>
 </Vector3>
 </Properties>
 <Item class="Motor6D" referent="RBX84">
@@ -2373,18 +2373,18 @@
 <Item class="MeshPart" referent="RBX90">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-587.126403808594</X>
-<Y>13.638784408569</Y>
-<Z>372.987609863281</Z>
-<R00>-0.150756821036</R00>
-<R01>0.015880636871</R01>
-<R02>-0.988443315029</R02>
-<R10>0.104130774736</R10>
-<R11>0.994563639164</R11>
-<R12>0.000097004930</R12>
-<R20>0.983071327209</R20>
-<R21>-0.102912738919</R21>
-<R22>-0.151590883732</R22>
+<X>-602.888671875000</X>
+<Y>13.793867111206</Y>
+<Z>384.213378906250</Z>
+<R00>-0.983998835087</R00>
+<R01>0.108479097486</R01>
+<R02>0.141346693039</R02>
+<R10>0.109743058681</R10>
+<R11>0.993959486485</R11>
+<R12>0.001154691796</R12>
+<R20>-0.140367627144</R20>
+<R21>0.016648031771</R21>
+<R22>-0.989959657192</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -2414,8 +2414,8 @@
 <R22>0.000000000000</R22>
 </CoordinateFrame>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -2424,9 +2424,9 @@
 <Z>1.394099593163</Z>
 </Vector3>
 <Vector3 name="Velocity">
-<X>-0.000295013189</X>
-<Y>-0.003540158272</Y>
-<Z>-0.011834118515</Z>
+<X>0.000000000000</X>
+<Y>-0.000093125047</Y>
+<Z>0.002060497645</Z>
 </Vector3>
 </Properties>
 <Item class="SurfaceAppearance" referent="RBX91">
@@ -2462,18 +2462,18 @@
 <Item class="MeshPart" referent="RBX93">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-587.195556640625</X>
-<Y>11.903544425964</Y>
-<Z>373.427337646484</Z>
-<R00>-0.150756821036</R00>
-<R01>0.015880636871</R01>
-<R02>-0.988443315029</R02>
-<R10>0.104130774736</R10>
-<R11>0.994563639164</R11>
-<R12>0.000097004930</R12>
-<R20>0.983071327209</R20>
-<R21>-0.102912738919</R21>
-<R22>-0.151590883732</R22>
+<X>-603.338562011719</X>
+<Y>12.061169624329</Y>
+<Z>384.145568847656</Z>
+<R00>-0.983998835087</R00>
+<R01>0.108479097486</R01>
+<R02>0.141346693039</R02>
+<R10>0.109743058681</R10>
+<R11>0.993959486485</R11>
+<R12>0.001154691796</R12>
+<R20>-0.140367627144</R20>
+<R21>0.016648031771</R21>
+<R22>-0.989959657192</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -2503,8 +2503,8 @@
 <R22>0.000000000000</R22>
 </CoordinateFrame>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -2513,9 +2513,9 @@
 <Z>2.823864459991</Z>
 </Vector3>
 <Vector3 name="Velocity">
-<X>-0.000080302358</X>
-<Y>-0.000963628292</Y>
-<Z>-0.001632930711</Z>
+<X>0.000000000000</X>
+<Y>-0.000024697847</Y>
+<Z>0.000312030723</Z>
 </Vector3>
 </Properties>
 <Item class="SurfaceAppearance" referent="RBX94">
@@ -2553,21 +2553,6 @@
 </Properties>
 <Item class="ParticleEmitter" referent="RBX97">
 <Properties>
-<ColorSequence name="Color">0 1 0.929412 0.14902 0 1 1 0.929412 0.14902 0 </ColorSequence>
-<NumberRange name="Lifetime">1 1 </NumberRange>
-<float name="LightEmission">1.000000000000</float>
-<float name="LightInfluence">0.100000001490</float>
-<bool name="LockedToPart">true</bool>
-<float name="Rate">2.000000000000</float>
-<NumberSequence name="Size">0 0 0 0.1 3.40417 0 0.2 4.9545 0 0.3 6.0411 0 0.4 6.85782 0 0.5 7.48828 0 0.6 7.97862 0 0.7 8.35777 0 0.8 8.64549 0 0.9 8.856 0 1 9 0 </NumberSequence>
-<NumberRange name="Speed">0 0 </NumberRange>
-<Content name="Texture"><url>rbxassetid://75621694061431</url></Content>
-<NumberSequence name="Transparency">0 0 0 1 1 0 </NumberSequence>
-<float name="ZOffset">-1.000000000000</float>
-</Properties>
-</Item>
-<Item class="ParticleEmitter" referent="RBX98">
-<Properties>
 <float name="Brightness">12.000000000000</float>
 <ColorSequence name="Color">0 1 0.184314 0.509804 0 1 1 0.184314 0.509804 0 </ColorSequence>
 <token name="FlipbookLayout">2</token>
@@ -2585,7 +2570,7 @@
 <float name="ZOffset">-2.000000000000</float>
 </Properties>
 </Item>
-<Item class="ParticleEmitter" referent="RBX99">
+<Item class="ParticleEmitter" referent="RBX98">
 <Properties>
 <float name="Brightness">4.000000000000</float>
 <ColorSequence name="Color">0 1 0.168627 0.568627 0 1 1 0.168627 0.568627 0 </ColorSequence>
@@ -2603,23 +2588,38 @@
 <float name="ZOffset">-1.000000000000</float>
 </Properties>
 </Item>
+<Item class="ParticleEmitter" referent="RBX99">
+<Properties>
+<ColorSequence name="Color">0 1 0.929412 0.14902 0 1 1 0.929412 0.14902 0 </ColorSequence>
+<NumberRange name="Lifetime">1 1 </NumberRange>
+<float name="LightEmission">1.000000000000</float>
+<float name="LightInfluence">0.100000001490</float>
+<bool name="LockedToPart">true</bool>
+<float name="Rate">2.000000000000</float>
+<NumberSequence name="Size">0 0 0 0.1 3.40417 0 0.2 4.9545 0 0.3 6.0411 0 0.4 6.85782 0 0.5 7.48828 0 0.6 7.97862 0 0.7 8.35777 0 0.8 8.64549 0 0.9 8.856 0 1 9 0 </NumberSequence>
+<NumberRange name="Speed">0 0 </NumberRange>
+<Content name="Texture"><url>rbxassetid://75621694061431</url></Content>
+<NumberSequence name="Transparency">0 0 0 1 1 0 </NumberSequence>
+<float name="ZOffset">-1.000000000000</float>
+</Properties>
+</Item>
 </Item>
 </Item>
 <Item class="MeshPart" referent="RBX100">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-586.517028808594</X>
-<Y>9.804088592529</Y>
-<Z>373.596679687500</Z>
-<R00>-0.401597023010</R00>
-<R01>-0.234071388841</R01>
-<R02>-0.885398507118</R02>
-<R10>-0.198930352926</R10>
-<R11>0.965998232365</R11>
-<R12>-0.165149033070</R12>
-<R20>0.893950045109</R20>
-<R21>0.109809286892</R21>
-<R22>-0.434505879879</R22>
+<X>-603.504333496094</X>
+<Y>9.962284088135</Y>
+<Z>384.823913574219</Z>
+<R00>-0.897706031799</R00>
+<R01>-0.115647301078</R01>
+<R02>0.425146788359</R02>
+<R10>-0.202275037766</R10>
+<R11>0.965414583683</R11>
+<R12>-0.164498329163</R12>
+<R20>-0.391419142485</R20>
+<R21>-0.233667686582</R21>
+<R22>-0.890051066875</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -2649,8 +2649,8 @@
 <R22>0.000000000000</R22>
 </CoordinateFrame>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -2659,9 +2659,9 @@
 <Z>1.226093649864</Z>
 </Vector3>
 <Vector3 name="Velocity">
-<X>0.000002384186</X>
-<Y>0.000028610229</Y>
-<Z>0.010337255895</Z>
+<X>0.000000000000</X>
+<Y>-0.000709216227</Y>
+<Z>-0.001805956825</Z>
 </Vector3>
 </Properties>
 <Item class="SurfaceAppearance" referent="RBX101">
@@ -2697,18 +2697,18 @@
 <Item class="MeshPart" referent="RBX103">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-585.226135253906</X>
-<Y>12.628776550293</Y>
-<Z>373.556701660156</Z>
-<R00>-0.004763007164</R00>
-<R01>-0.602797210217</R01>
-<R02>-0.797880232334</R02>
-<R10>0.214943587780</R10>
-<R11>0.778622210026</R11>
-<R12>-0.589531064034</R12>
-<R20>0.976614832878</R20>
-<R21>-0.174307182431</R21>
-<R22>0.125858828425</R22>
+<X>-603.442504882812</X>
+<Y>12.788080215454</Y>
+<Z>386.117065429688</Z>
+<R00>-0.975429177284</R00>
+<R01>0.171380311251</R01>
+<R02>-0.138444900513</R02>
+<R10>0.220238566399</R10>
+<R11>0.774949252605</R11>
+<R12>-0.592409431934</R12>
+<R20>0.005760461092</R20>
+<R21>-0.608344256878</R21>
+<R22>-0.793652653694</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -2738,8 +2738,8 @@
 <R22>0.000000000000</R22>
 </CoordinateFrame>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -2748,9 +2748,9 @@
 <Z>1.409132122993</Z>
 </Vector3>
 <Vector3 name="Velocity">
-<X>-0.000017136335</X>
-<Y>-0.000205636024</Y>
-<Z>-0.006843969226</Z>
+<X>0.000000000000</X>
+<Y>-0.002014137106</Y>
+<Z>0.001045556972</Z>
 </Vector3>
 </Properties>
 <Item class="SurfaceAppearance" referent="RBX104">
@@ -2786,18 +2786,18 @@
 <Item class="MeshPart" referent="RBX106">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-586.408691406250</X>
-<Y>9.126094818115</Y>
-<Z>373.623535156250</Z>
-<R00>-0.446969985962</R00>
-<R01>-0.127622127533</R01>
-<R02>-0.885398507118</R02>
-<R10>0.045839846134</R10>
-<R11>0.985202848911</R11>
-<R12>-0.165149033070</R12>
-<R20>0.893373727798</R20>
-<R21>-0.114403180778</R21>
-<R22>-0.434505879879</R22>
+<X>-603.529602050781</X>
+<Y>9.284523963928</Y>
+<Z>384.932189941406</Z>
+<R00>-0.897910118103</R00>
+<R01>0.114052191377</R01>
+<R02>0.425146788359</R02>
+<R10>0.047257944942</R10>
+<R11>0.985244810581</R11>
+<R12>-0.164498329163</R12>
+<R20>-0.437635064125</R20>
+<R21>-0.127613097429</R21>
+<R22>-0.890051066875</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -2827,8 +2827,8 @@
 <R22>0.000000000000</R22>
 </CoordinateFrame>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -2837,9 +2837,9 @@
 <Z>1.254072189331</Z>
 </Vector3>
 <Vector3 name="Velocity">
-<X>0.000015497208</X>
-<Y>0.000185966492</Y>
-<Z>0.014256976545</Z>
+<X>0.000000000000</X>
+<Y>-0.000818478060</Y>
+<Z>-0.002489885315</Z>
 </Vector3>
 </Properties>
 <Item class="SurfaceAppearance" referent="RBX107">
@@ -2875,18 +2875,18 @@
 <Item class="MeshPart" referent="RBX109">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-584.634338378906</X>
-<Y>11.779300689697</Y>
-<Z>373.536956787109</Z>
-<R00>0.198866754770</R00>
-<R01>-0.569068670273</R01>
-<R02>-0.797880232334</R02>
-<R10>-0.060320392251</R10>
-<R11>0.805490374565</R11>
-<R12>-0.589531064034</R12>
-<R20>0.978168368340</R20>
-<R21>0.165366545320</R21>
-<R22>0.125858828425</R22>
+<X>-603.416381835938</X>
+<Y>11.941446304321</Y>
+<Z>386.711608886719</Z>
+<R00>-0.974995374680</R00>
+<R01>-0.173831194639</R01>
+<R02>-0.138444900513</R02>
+<R10>-0.059129595757</R10>
+<R11>0.803464412689</R11>
+<R12>-0.592409431934</R12>
+<R20>0.214214742184</R20>
+<R21>-0.569410145283</R21>
+<R22>-0.793652653694</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -2916,8 +2916,8 @@
 <R22>0.000000000000</R22>
 </CoordinateFrame>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -2926,9 +2926,9 @@
 <Z>1.189151763916</Z>
 </Vector3>
 <Vector3 name="Velocity">
-<X>-0.000026777387</X>
-<Y>-0.000321328640</Y>
-<Z>-0.002155534923</Z>
+<X>0.000000000000</X>
+<Y>-0.002614091616</Y>
+<Z>0.000191217798</Z>
 </Vector3>
 </Properties>
 <Item class="SurfaceAppearance" referent="RBX110">
@@ -2964,18 +2964,18 @@
 <Item class="MeshPart" referent="RBX112">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-584.282226562500</X>
-<Y>11.238266944885</Y>
-<Z>373.437622070312</Z>
-<R00>0.198866754770</R00>
-<R01>-0.569068670273</R01>
-<R02>-0.797880232334</R02>
-<R10>-0.060320392251</R10>
-<R11>0.805490374565</R11>
-<R12>-0.589531064034</R12>
-<R20>0.978168368340</R20>
-<R21>0.165366545320</R21>
-<R22>0.125858828425</R22>
+<X>-603.311828613281</X>
+<Y>11.401668548584</Y>
+<Z>387.064117431641</Z>
+<R00>-0.974995374680</R00>
+<R01>-0.173831194639</R01>
+<R02>-0.138444900513</R02>
+<R10>-0.059129595757</R10>
+<R11>0.803464412689</R11>
+<R12>-0.592409431934</R12>
+<R20>0.214214742184</R20>
+<R21>-0.569410145283</R21>
+<R22>-0.793652653694</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -3005,8 +3005,8 @@
 <R22>0.000000000000</R22>
 </CoordinateFrame>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -3015,9 +3015,9 @@
 <Z>1.183310270309</Z>
 </Vector3>
 <Vector3 name="Velocity">
-<X>-0.000075280666</X>
-<Y>-0.000903367996</Y>
-<Z>0.000842655078</Z>
+<X>0.000000000000</X>
+<Y>-0.002969808178</Y>
+<Z>-0.000353472511</Z>
 </Vector3>
 </Properties>
 <Item class="SurfaceAppearance" referent="RBX113">
@@ -3053,18 +3053,18 @@
 <Item class="MeshPart" referent="RBX115">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-586.232604980469</X>
-<Y>8.285021781921</Y>
-<Z>373.577789306641</Z>
-<R00>-0.446969985962</R00>
-<R01>-0.127622127533</R01>
-<R02>-0.885398507118</R02>
-<R10>0.045839846134</R10>
-<R11>0.985202848911</R11>
-<R12>-0.165149033070</R12>
-<R20>0.893373727798</R20>
-<R21>-0.114403180778</R21>
-<R22>-0.434505879879</R22>
+<X>-603.482849121094</X>
+<Y>8.443193435669</Y>
+<Z>385.106719970703</Z>
+<R00>-0.897910118103</R00>
+<R01>0.114052191377</R01>
+<R02>0.425146788359</R02>
+<R10>0.047257944942</R10>
+<R11>0.985244810581</R11>
+<R12>-0.164498329163</R12>
+<R20>-0.437635064125</R20>
+<R21>-0.127613097429</R21>
+<R22>-0.890051066875</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -3094,8 +3094,8 @@
 <R22>0.000000000000</R22>
 </CoordinateFrame>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -3104,9 +3104,9 @@
 <Z>1.141082048416</Z>
 </Vector3>
 <Vector3 name="Velocity">
-<X>-0.000006839633</X>
-<Y>-0.000082075596</Y>
-<Z>0.019099159166</Z>
+<X>0.000000000000</X>
+<Y>-0.000994596514</Y>
+<Z>-0.003338872921</Z>
 </Vector3>
 </Properties>
 <Item class="SurfaceAppearance" referent="RBX116">
@@ -3142,18 +3142,18 @@
 <Item class="MeshPart" referent="RBX118">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-587.262634277344</X>
-<Y>9.371397972107</Y>
-<Z>373.863433837891</Z>
-<R00>-0.151453703642</R00>
-<R01>0.006449029781</R01>
-<R02>-0.988443315029</R02>
-<R10>0.041910395026</R10>
-<R11>0.999121367931</R11>
-<R12>0.000097004930</R12>
-<R20>0.987575471401</R20>
-<R21>-0.041411358863</R21>
-<R22>-0.151590883732</R22>
+<X>-603.782165527344</X>
+<Y>9.530209541321</Y>
+<Z>384.079284667969</Z>
+<R00>-0.989048004150</R00>
+<R01>0.042490143329</R01>
+<R02>0.141346693039</R02>
+<R10>0.043085753918</R10>
+<R11>0.999070823193</R11>
+<R12>0.001154691796</R12>
+<R20>-0.141166299582</R20>
+<R21>0.007232071832</R21>
+<R22>-0.989959657192</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -3183,8 +3183,8 @@
 <R22>-0.210989713669</R22>
 </CoordinateFrame>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -3193,9 +3193,9 @@
 <Z>3.889545202255</Z>
 </Vector3>
 <Vector3 name="Velocity">
-<X>0.000132635236</X>
-<Y>0.001591622829</Y>
-<Z>0.013236617669</Z>
+<X>0.000000000000</X>
+<Y>0.000042189589</Y>
+<Z>-0.002241963753</Z>
 </Vector3>
 </Properties>
 <Item class="SurfaceAppearance" referent="RBX119">
@@ -3231,18 +3231,18 @@
 <Item class="MeshPart" referent="RBX121">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-587.219299316406</X>
-<Y>10.690568923950</Y>
-<Z>373.579010009766</Z>
-<R00>-0.151453703642</R00>
-<R01>0.006449029781</R01>
-<R02>-0.988443315029</R02>
-<R10>0.041910395026</R10>
-<R11>0.999121367931</R11>
-<R12>0.000097004930</R12>
-<R20>0.987575471401</R20>
-<R21>-0.041411358863</R21>
-<R22>-0.151590883732</R22>
+<X>-603.495971679688</X>
+<Y>10.849040985107</Y>
+<Z>384.121307373047</Z>
+<R00>-0.989048004150</R00>
+<R01>0.042490143329</R01>
+<R02>0.141346693039</R02>
+<R10>0.043085753918</R10>
+<R11>0.999070823193</R11>
+<R12>0.001154691796</R12>
+<R20>-0.141166299582</R20>
+<R21>0.007232071832</R21>
+<R22>-0.989959657192</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -3272,8 +3272,8 @@
 <R22>0.000000000000</R22>
 </CoordinateFrame>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -3282,9 +3282,9 @@
 <Z>2.284553050995</Z>
 </Vector3>
 <Vector3 name="Velocity">
-<X>-0.000006243587</X>
-<Y>-0.000074923038</Y>
-<Z>0.005485940725</Z>
+<X>0.000000000000</X>
+<Y>-0.000000215567</Y>
+<Z>-0.000911129580</Z>
 </Vector3>
 </Properties>
 <Item class="SurfaceAppearance" referent="RBX122">
@@ -3499,18 +3499,18 @@
 <Item class="MeshPart" referent="RBX134">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-587.937683105469</X>
-<Y>9.803479194641</Y>
-<Z>373.423736572266</Z>
-<R00>0.266471087933</R00>
-<R01>0.259653180838</R01>
-<R02>-0.928209781647</R02>
-<R10>-0.169151753187</R10>
-<R11>0.960681974888</R11>
-<R12>0.220176652074</R12>
-<R20>0.948884010315</R20>
-<R21>0.098337627947</R21>
-<R22>0.299914777279</R22>
+<X>-603.346801757812</X>
+<Y>9.963019371033</Y>
+<Z>383.399536132812</Z>
+<R00>-0.945899724960</R00>
+<R01>-0.098062440753</R01>
+<R02>-0.309285759926</R02>
+<R10>-0.171970829368</R10>
+<R11>0.959850907326</R11>
+<R12>0.221613362432</R12>
+<R20>0.275136291981</R20>
+<R21>0.262812137604</R21>
+<R22>-0.924786567688</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -3540,8 +3540,8 @@
 <R22>0.000000000000</R22>
 </CoordinateFrame>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -3550,9 +3550,9 @@
 <Z>1.226093649864</Z>
 </Vector3>
 <Vector3 name="Velocity">
-<X>-0.000082060695</X>
-<Y>-0.000984728336</Y>
-<Z>0.011034505442</Z>
+<X>0.000000000000</X>
+<Y>0.000728124520</Y>
+<Z>-0.001805214910</Z>
 </Vector3>
 </Properties>
 <Item class="SurfaceAppearance" referent="RBX135">
@@ -3588,18 +3588,18 @@
 <Item class="MeshPart" referent="RBX137">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-589.149475097656</X>
-<Y>12.677751541138</Y>
-<Z>373.151367187500</Z>
-<R00>-0.012716427445</R00>
-<R01>0.661199271679</R01>
-<R02>-0.750102698803</R02>
-<R10>0.263166338205</R10>
-<R11>0.725929081440</R11>
-<R12>0.635429382324</R12>
-<R20>0.964666724205</R20>
-<R21>-0.189321398735</R21>
-<R22>-0.183236569166</R22>
+<X>-603.076965332031</X>
+<Y>12.843535423279</Y>
+<Z>382.191375732422</Z>
+<R00>-0.963301479816</R00>
+<R01>0.198589175940</R01>
+<R02>0.180590346456</R02>
+<R10>0.268413007259</R10>
+<R11>0.718256711960</R11>
+<R12>0.641920626163</R12>
+<R20>-0.002231761813</R20>
+<R21>0.666835844517</R21>
+<R22>-0.745201528072</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -3629,8 +3629,8 @@
 <R22>0.000000000000</R22>
 </CoordinateFrame>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -3639,9 +3639,9 @@
 <Z>1.409132122993</Z>
 </Vector3>
 <Vector3 name="Velocity">
-<X>-0.000215053558</X>
-<Y>-0.002580642700</Y>
-<Z>-0.005215238780</Z>
+<X>0.000000000000</X>
+<Y>0.001947280485</Y>
+<Z>0.001101516886</Z>
 </Vector3>
 </Properties>
 <Item class="SurfaceAppearance" referent="RBX138">
@@ -3677,18 +3677,18 @@
 <Item class="MeshPart" referent="RBX140">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-588.086730957031</X>
-<Y>9.129735946655</Y>
-<Z>373.442443847656</Z>
-<R00>0.311565905809</R00>
-<R01>0.203355133533</R01>
-<R02>-0.928209781647</R02>
-<R10>0.019400462508</R10>
-<R11>0.975267052650</R11>
-<R12>0.220176652074</R12>
-<R20>0.950026512146</R20>
-<R21>-0.086607210338</R21>
-<R22>0.299914777279</R22>
+<X>-603.368957519531</X>
+<Y>9.289874076843</Y>
+<Z>383.250366210938</Z>
+<R00>-0.946274101734</R00>
+<R01>0.094381183386</R01>
+<R02>-0.309285759926</R02>
+<R10>0.024794891477</R10>
+<R11>0.974819421768</R11>
+<R12>0.221613362432</R12>
+<R20>0.322413921356</R20>
+<R21>0.202038273215</R21>
+<R22>-0.924786567688</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -3718,8 +3718,8 @@
 <R22>0.000000000000</R22>
 </CoordinateFrame>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -3728,9 +3728,9 @@
 <Z>1.254072189331</Z>
 </Vector3>
 <Vector3 name="Velocity">
-<X>-0.000072926283</X>
-<Y>-0.000875115395</Y>
-<Z>0.015054997057</Z>
+<X>0.000000000000</X>
+<Y>0.000878652092</Y>
+<Z>-0.002484486671</Z>
 </Vector3>
 </Properties>
 <Item class="SurfaceAppearance" referent="RBX141">
@@ -3766,18 +3766,18 @@
 <Item class="MeshPart" referent="RBX143">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-589.791442871094</X>
-<Y>11.871310234070</Y>
-<Z>373.125030517578</Z>
-<R00>-0.260147303343</R00>
-<R01>0.608004570007</R01>
-<R02>-0.750102698803</R02>
-<R10>-0.028780862689</R10>
-<R11>0.771622478962</R11>
-<R12>0.635429382324</R12>
-<R20>0.965139985085</R20>
-<R21>0.186893805861</R21>
-<R22>-0.183236569166</R22>
+<X>-603.056091308594</X>
+<Y>12.043576240540</Y>
+<Z>381.542358398438</Z>
+<R00>-0.966160655022</R00>
+<R01>-0.184176594019</R01>
+<R02>0.180590346456</R02>
+<R10>-0.026097998023</R10>
+<R11>0.766327023506</R11>
+<R12>0.641920626163</R12>
+<R20>-0.256618052721</R20>
+<R21>0.615485370159</R21>
+<R22>-0.745201528072</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -3807,8 +3807,8 @@
 <R22>0.000000000000</R22>
 </CoordinateFrame>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -3817,9 +3817,9 @@
 <Z>1.189151883125</Z>
 </Vector3>
 <Vector3 name="Velocity">
-<X>-0.000227913260</X>
-<Y>-0.002734959126</Y>
-<Z>-0.000176535919</Z>
+<X>0.000000000000</X>
+<Y>0.002602204680</Y>
+<Z>0.000294277212</Z>
 </Vector3>
 </Properties>
 <Item class="SurfaceAppearance" referent="RBX144">
@@ -3855,18 +3855,18 @@
 <Item class="MeshPart" referent="RBX146">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-590.170471191406</X>
-<Y>11.351380348206</Y>
-<Z>373.013031005859</Z>
-<R00>-0.260147303343</R00>
-<R01>0.608004570007</R01>
-<R02>-0.750102698803</R02>
-<R10>-0.028780862689</R10>
-<R11>0.771622478962</R11>
-<R12>0.635429382324</R12>
-<R20>0.965139985085</R20>
-<R21>0.186893805861</R21>
-<R22>-0.183236569166</R22>
+<X>-602.945800781250</X>
+<Y>11.526950836182</Y>
+<Z>381.158325195312</Z>
+<R00>-0.966160655022</R00>
+<R01>-0.184176594019</R01>
+<R02>0.180590346456</R02>
+<R10>-0.026097998023</R10>
+<R11>0.766327023506</R11>
+<R12>0.641920626163</R12>
+<R20>-0.256618052721</R20>
+<R21>0.615485370159</R21>
+<R22>-0.745201528072</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -3896,8 +3896,8 @@
 <R22>0.000000000000</R22>
 </CoordinateFrame>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -3906,9 +3906,9 @@
 <Z>1.183310389519</Z>
 </Vector3>
 <Vector3 name="Velocity">
-<X>-0.000282600522</X>
-<Y>-0.003391206264</Y>
-<Z>0.003055000678</Z>
+<X>0.000000000000</X>
+<Y>0.002989732660</Y>
+<Z>-0.000227050041</Z>
 </Vector3>
 </Properties>
 <Item class="SurfaceAppearance" referent="RBX147">
@@ -3944,18 +3944,18 @@
 <Item class="MeshPart" referent="RBX149">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-588.305297851562</X>
-<Y>8.301083564758</Y>
-<Z>373.364624023438</Z>
-<R00>0.311565905809</R00>
-<R01>0.203355133533</R01>
-<R02>-0.928209781647</R02>
-<R10>0.019400462508</R10>
-<R11>0.975267052650</R11>
-<R12>0.220176652074</R12>
-<R20>0.950026512146</R20>
-<R21>-0.086607210338</R21>
-<R22>0.299914777279</R22>
+<X>-603.298278808594</X>
+<Y>8.460743904114</Y>
+<Z>383.031188964844</Z>
+<R00>-0.946274101734</R00>
+<R01>0.094381183386</R01>
+<R02>-0.309285759926</R02>
+<R10>0.024794891477</R10>
+<R11>0.974819421768</R11>
+<R12>0.221613362432</R12>
+<R20>0.322413921356</R20>
+<R21>0.202038273215</R21>
+<R22>-0.924786567688</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -3985,8 +3985,8 @@
 <R22>0.000000000000</R22>
 </CoordinateFrame>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -3995,9 +3995,9 @@
 <Z>1.141082167625</Z>
 </Vector3>
 <Vector3 name="Velocity">
-<X>-0.000110924244</X>
-<Y>-0.001331090927</Y>
-<Z>0.020017104223</Z>
+<X>0.000000000000</X>
+<Y>0.001099824090</Y>
+<Z>-0.003321162658</Z>
 </Vector3>
 </Properties>
 <Item class="SurfaceAppearance" referent="RBX150">
@@ -4033,18 +4033,18 @@
 <Item class="MeshPart" referent="RBX152">
 <Properties>
 <CoordinateFrame name="CFrame">
-<X>-587.053466796875</X>
-<Y>13.369748115540</Y>
-<Z>372.511932373047</Z>
-<R00>-0.150756821036</R00>
-<R01>0.015880636871</R01>
-<R02>-0.988443315029</R02>
-<R10>0.104130774736</R10>
-<R11>0.994563639164</R11>
-<R12>0.000097004930</R12>
-<R20>0.983071327209</R20>
-<R21>-0.102912738919</R21>
-<R22>-0.151590883732</R22>
+<X>-602.413757324219</X>
+<Y>13.522118568420</Y>
+<Z>384.280883789062</Z>
+<R00>-0.983998835087</R00>
+<R01>0.108479097486</R01>
+<R02>0.141346693039</R02>
+<R10>0.109743058681</R10>
+<R11>0.993959486485</R11>
+<R12>0.001154691796</R12>
+<R20>-0.140367627144</R20>
+<R21>0.016648031771</R21>
+<R22>-0.989959657192</R22>
 </CoordinateFrame>
 <bool name="CanCollide">false</bool>
 <string name="CollisionGroup">Stands</string>
@@ -4080,8 +4080,8 @@
 <R22>0.000000000000</R22>
 </CoordinateFrame>
 <Vector3 name="RotVelocity">
-<X>-0.005859375000</X>
-<Y>0.000488281250</Y>
+<X>0.001009101048</X>
+<Y>0.000000000000</Y>
 <Z>0.000000000000</Z>
 </Vector3>
 <Vector3 name="Size">
@@ -4090,9 +4090,9 @@
 <Z>0.750171601772</Z>
 </Vector3>
 <Vector3 name="Velocity">
-<X>-0.000527277589</X>
-<Y>-0.006327331066</Y>
-<Z>-0.010293347761</Z>
+<X>0.000000000000</X>
+<Y>-0.000161244301</Y>
+<Z>0.001786275767</Z>
 </Vector3>
 </Properties>
 <Item class="Attachment" referent="RBX153">
